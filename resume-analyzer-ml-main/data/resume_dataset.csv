@@ -1,0 +1,1674 @@
+category,resume_text
+Data Science,"Skills * Programming Languages: Python (pandas, numpy, scipy, scikit-learn, matplotlib), Sql, Java, JavaScript/JQuery. * Machine learning: Regression, SVM, NaÃ¯ve Bayes, KNN, Random Forest, Decision Trees, Boosting techniques, Cluster Analysis, Word Embedding, Sentiment Analysis, Natural Language processing, Dimensionality reduction, Topic Modelling (LDA, NMF), PCA & Neural Nets. * Database Visualizations: Mysql, SqlServer, Cassandra, Hbase, ElasticSearch D3.js, DC.js, Plotly, kibana, matplotlib, ggplot, Tableau. * Others: Regular Expression, HTML, CSS, Angular 6, Logstash, Kafka, Python Flask, Git, Docker, computer vision - Open CV and understanding of Deep learning.Education Details 
+
+Data Science Assurance Associate 
+
+Data Science Assurance Associate - Ernst & Young LLP
+Skill Details 
+JAVASCRIPT- Exprience - 24 months
+jQuery- Exprience - 24 months
+Python- Exprience - 24 monthsCompany Details 
+company - Ernst & Young LLP
+description - Fraud Investigations and Dispute Services   Assurance
+TECHNOLOGY ASSISTED REVIEW
+TAR (Technology Assisted Review) assists in accelerating the review process and run analytics and generate reports.
+* Core member of a team helped in developing automated review platform tool from scratch for assisting E discovery domain, this tool implements predictive coding and topic modelling by automating reviews, resulting in reduced labor costs and time spent during the lawyers review.
+* Understand the end to end flow of the solution, doing research and development for classification models, predictive analysis and mining of the information present in text data. Worked on analyzing the outputs and precision monitoring for the entire tool.
+* TAR assists in predictive coding, topic modelling from the evidence by following EY standards. Developed the classifier models in order to identify ""red flags"" and fraud-related issues.
+
+Tools & Technologies: Python, scikit-learn, tfidf, word2vec, doc2vec, cosine similarity, NaÃ¯ve Bayes, LDA, NMF for topic modelling, Vader and text blob for sentiment analysis. Matplot lib, Tableau dashboard for reporting.
+
+MULTIPLE DATA SCIENCE AND ANALYTIC PROJECTS (USA CLIENTS)
+TEXT ANALYTICS - MOTOR VEHICLE CUSTOMER REVIEW DATA * Received customer feedback survey data for past one year. Performed sentiment (Positive, Negative & Neutral) and time series analysis on customer comments across all 4 categories.
+* Created heat map of terms by survey category based on frequency of words * Extracted Positive and Negative words across all the Survey categories and plotted Word cloud.
+* Created customized tableau dashboards for effective reporting and visualizations.
+CHATBOT * Developed a user friendly chatbot for one of our Products which handle simple questions about hours of operation, reservation options and so on.
+* This chat bot serves entire product related questions. Giving overview of tool via QA platform and also give recommendation responses so that user question to build chain of relevant answer.
+* This too has intelligence to build the pipeline of questions as per user requirement and asks the relevant /recommended questions.
+
+Tools & Technologies: Python, Natural language processing, NLTK, spacy, topic modelling, Sentiment analysis, Word Embedding, scikit-learn, JavaScript/JQuery, SqlServer
+
+INFORMATION GOVERNANCE
+Organizations to make informed decisions about all of the information they store. The integrated Information Governance portfolio synthesizes intelligence across unstructured data sources and facilitates action to ensure organizations are best positioned to counter information risk.
+* Scan data from multiple sources of formats and parse different file formats, extract Meta data information, push results for indexing elastic search and created customized, interactive dashboards using kibana.
+* Preforming ROT Analysis on the data which give information of data which helps identify content that is either Redundant, Outdated, or Trivial.
+* Preforming full-text search analysis on elastic search with predefined methods which can tag as (PII) personally identifiable information (social security numbers, addresses, names, etc.) which frequently targeted during cyber-attacks.
+Tools & Technologies: Python, Flask, Elastic Search, Kibana
+
+FRAUD ANALYTIC PLATFORM
+Fraud Analytics and investigative platform to review all red flag cases.
+â¢ FAP is a Fraud Analytics and investigative platform with inbuilt case manager and suite of Analytics for various ERP systems.
+* It can be used by clients to interrogate their Accounting systems for identifying the anomalies which can be indicators of fraud by running advanced analytics
+Tools & Technologies: HTML, JavaScript, SqlServer, JQuery, CSS, Bootstrap, Node.js, D3.js, DC.js"
+Data Science,"Education Details 
+May 2013 to May 2017 B.E   UIT-RGPV
+Data Scientist 
+
+Data Scientist - Matelabs
+Skill Details 
+Python- Exprience - Less than 1 year months
+Statsmodels- Exprience - 12 months
+AWS- Exprience - Less than 1 year months
+Machine learning- Exprience - Less than 1 year months
+Sklearn- Exprience - Less than 1 year months
+Scipy- Exprience - Less than 1 year months
+Keras- Exprience - Less than 1 year monthsCompany Details 
+company - Matelabs
+description - ML Platform for business professionals, dummies and enthusiasts.
+60/A Koramangala 5th block,
+Achievements/Tasks behind sukh sagar, Bengaluru,
+India                               Developed and deployed auto preprocessing steps of machine learning mainly missing value
+treatment, outlier detection, encoding, scaling, feature selection and dimensionality reduction.
+Deployed automated classification and regression model.
+linkedin.com/in/aditya-rathore-
+b4600b146                           Reasearch and deployed the time series forecasting model ARIMA, SARIMAX, Holt-winter and
+Prophet.
+Worked on meta-feature extracting problem.
+github.com/rathorology
+Implemented a state of the art research paper on outlier detection for mixed attributes.
+company - Matelabs
+description -"
+Data Science,"Areas of Interest Deep Learning, Control System Design, Programming in-Python, Electric Machinery, Web Development, Analytics Technical Activities q Hindustan Aeronautics Limited, Bangalore - For 4 weeks under the guidance of Mr. Satish, Senior Engineer in the hangar of Mirage 2000 fighter aircraft Technical Skills Programming Matlab, Python and Java, LabView, Python WebFrameWork-Django, Flask, LTSPICE-intermediate Languages and and MIPOWER-intermediate, Github (GitBash), Jupyter Notebook, Xampp, MySQL-Basics, Python Software Packages Interpreters-Anaconda, Python2, Python3, Pycharm, Java IDE-Eclipse Operating Systems Windows, Ubuntu, Debian-Kali Linux Education Details 
+January 2019 B.Tech. Electrical and Electronics Engineering  Manipal Institute of Technology
+January 2015    DEEKSHA CENTER
+January 2013    Little Flower Public School
+August 2000    Manipal Academy of Higher
+DATA SCIENCE 
+
+DATA SCIENCE AND ELECTRICAL ENTHUSIAST
+Skill Details 
+Data Analysis- Exprience - Less than 1 year months
+excel- Exprience - Less than 1 year months
+Machine Learning- Exprience - Less than 1 year months
+mathematics- Exprience - Less than 1 year months
+Python- Exprience - Less than 1 year months
+Matlab- Exprience - Less than 1 year months
+Electrical Engineering- Exprience - Less than 1 year months
+Sql- Exprience - Less than 1 year monthsCompany Details 
+company - THEMATHCOMPANY
+description - I am currently working with a Casino based operator(name not to be disclosed) in Macau.I need to segment the customers who visit their property based on the value the patrons bring into the company.Basically prove that the segmentation can be done in much better way than the current system which they have with proper numbers to back it up.Henceforth they can implement target marketing strategy to attract their customers who add value to the business."
+Data Science,"Skills â¢ R â¢ Python â¢ SAP HANA â¢ Tableau â¢ SAP HANA SQL â¢ SAP HANA PAL â¢ MS SQL â¢ SAP Lumira â¢ C# â¢ Linear Programming â¢ Data Modelling â¢ Advance Analytics â¢ SCM Analytics â¢ Retail Analytics â¢Social Media Analytics â¢ NLP Education Details 
+January 2017 to January 2018 PGDM Business Analytics  Great Lakes Institute of Management & Illinois Institute of Technology
+January 2013 Bachelor of Engineering Electronics and Communication Bengaluru, Karnataka New Horizon College of Engineering, Bangalore Visvesvaraya Technological University
+Data Science Consultant 
+
+Consultant - Deloitte USI
+Skill Details 
+LINEAR PROGRAMMING- Exprience - 6 months
+RETAIL- Exprience - 6 months
+RETAIL MARKETING- Exprience - 6 months
+SCM- Exprience - 6 months
+SQL- Exprience - Less than 1 year months
+Deep Learning- Exprience - Less than 1 year months
+Machine learning- Exprience - Less than 1 year months
+Python- Exprience - Less than 1 year months
+R- Exprience - Less than 1 year monthsCompany Details 
+company - Deloitte USI
+description - The project involved analysing historic deals and coming with insights to optimize future deals.
+Role: Was given raw data, carried out end to end analysis and presented insights to client.
+Key Responsibilities:
+â¢ Extract data from client systems across geographies.
+â¢ Understand and build reports in tableau. Infer meaningful insights to optimize prices and find out process blockades.
+Technical Environment: R, Tableau.
+
+Industry: Cross Industry
+Service Area: Cross Industry - Products
+Project Name: Handwriting recognition
+Consultant: 3 months.
+The project involved taking handwritten images and converting them to digital text images by object detection and sentence creation.
+Role: I was developing sentence correction functionality.
+Key Responsibilities:
+â¢ Gather data large enough to capture all English words
+â¢ Train LSTM models on words.
+Technical Environment: Python.
+
+Industry: Finance
+Service Area: Financial Services - BI development Project Name: SWIFT
+Consultant: 8 months.
+The project was to develop an analytics infrastructure on top of SAP S/4, it would user to view
+financial reports to respective departments. Reporting also included forecasting expenses.
+Role: I was leading the offshore team.
+Key Responsibilities:
+â¢ Design & Develop data models for reporting.
+â¢ Develop ETL for data flow
+â¢ Validate various reports.
+Technical Environment: SAP HANA, Tableau, SAP AO.
+
+Industry: Healthcare Analytics
+Service Area: Life Sciences - Product development Project Name: Clinical Healthcare System
+Consultant: 2 months.
+The project was to develop an analytics infrastructure on top of Argus, it would allow users to query faster and provide advance analytics capabilities.
+Role: I was involved from design to deploy phase, performed a lot of data restructuring and built
+models for insights.
+Key Responsibilities:
+â¢ Design & Develop data models for reporting.
+â¢ Develop and deploy analytical models.
+â¢ Validate various reports.
+Technical Environment: Data Modelling, SAP HANA, Tableau, NLP.
+
+Industry: FMCG
+Service Area: Trade & Promotion
+Project Name: Consumption Based Planning for Flowers Foods Consultant; 8 months.
+The project involved setting up of CRM and CBP modules.
+Role: I was involved in key data decomposition activities and setting up the base for future year
+forecast. Over the course of the project I developed various models and carried out key
+performance improvements.
+Key Responsibilities:
+â¢ Design & Develop HANA models for decomposition.
+â¢ Develop data flow for forecast.
+â¢ Developed various views for reporting of Customer/Sales/Funds.
+â¢ Validate various reports in BOBJ.
+Technical Environment: Data Modelling, SAP HANA, BOBJ, Time Series Forecasting.
+
+Internal Initiative Industry: FMCG
+Customer Segmentation and RFM analysis Consultant; 3 months.
+The initiative involved setting up of HANA-Python interface and advance analytics on Python. Over the course I had successfully segmented data into five core segments using K-means and carried out RFM analysis in Python. Also developed algorithm to categorize any new customer under the defined buckets.
+Technical Environment: Anaconda3, Python3.6, HANA SPS12
+
+Industry: Telecom Invoice state detection Consultant; 1 months.
+The initiative was to reduce the manual effort in verifying closed and open invoices manually, it
+involved development to a decision tree to classify open/closed invoices. This enabled effort
+reduction by 60%.
+Technical Environment: R, SAP PAL, SAP HANA SPS12
+
+Accenture Experience
+Industry: Analytics - Cross Industry
+In Process Analytics for SAP Senior Developer; 19 months.
+Accenture Solutions Pvt. Ltd., India
+The project involved development of SAP analytics tool - In Process Analytics (IPA) . My role was to develop database objects and data models to provide operational insights to clients.
+Role: I have developed various Finance related KPIs and spearheaded various deployments.
+Introduced SAP Predictive analytics to reduce development time and reuse functionalities for KPIs and prepared production planning reports.
+Key Responsibilities:
+â¢ Involved in information gather phase.
+â¢ Designed and implemented SAP HANA data modelling using Attribute View, Analytic View, and
+Calculation View.
+â¢ Developed various KPI's individually using complex SQL scripts in Calculation views.
+â¢ Created procedures in HANA Database.
+â¢ Took ownership and developed Dashboard functionality.
+â¢ Involved in building data processing algorithms to be executed in R server for cluster analysis.
+Technical Environment: R, SAP HANA, T-SQL.
+Industry: Cross Industry
+Accenture Testing Accelerator for SAP Database Developer; 21 months.
+Accenture Solutions Pvt. Ltd., India
+Role: I have taken care of all development activities for the ATAS tool and have also completed
+various deployments of the product.
+Apart from these activities I was also actively involved in maintenance of the database servers
+(Production & Quality)
+Key Responsibilities:
+â¢ Analyzing business requirements, understanding the scope, getting requirements clarified
+interacting with business and further transform all requirements to generate attribute
+mapping documents and reviewing mapping specification documentation
+â¢ Create / Update database objects like tables, views, stored procedures, function, and packages
+â¢ Monitored SQL Server Error Logs and Application Logs through SQL Server Agent
+â¢ Prepared Data Flow Diagrams, Entity Relationship Diagrams using UML
+â¢ Responsible for Designing, developing and Normalization of database tables
+â¢ Experience in performance tuning using SQL profiler.
+â¢ Involved in QA, UAT, knowledge transfer and support activities
+Technical Environment: SQL Server 2008/2014, Visual Studio 2010, Windows Server, Performance
+Monitor, SQL Server Profiler, C#, PL-SQL, T-SQL."
+Data Science,"Education Details 
+ MCA   YMCAUST,  Faridabad,  Haryana
+Data Science internship 
+
+
+Skill Details 
+Data Structure- Exprience - Less than 1 year months
+C- Exprience - Less than 1 year months
+Data Analysis- Exprience - Less than 1 year months
+Python- Exprience - Less than 1 year months
+Core Java- Exprience - Less than 1 year months
+Database Management- Exprience - Less than 1 year monthsCompany Details 
+company - Itechpower
+description -"
+Data Science,"SKILLS C Basics, IOT, Python, MATLAB, Data Science, Machine Learning, HTML, Microsoft Word, Microsoft Excel, Microsoft Powerpoint. RECOGNITION Academic Secured First place in B.Tech.Education Details 
+August 2014 to May 2018 B.Tech.  Ghatkesar, Andhra Pradesh Aurora's Scientific and Technological Institute
+June 2012 to May 2014  Secondary Education Warangal, Telangana SR Junior College
+Data Science 
+
+
+Skill Details 
+MS OFFICE- Exprience - Less than 1 year months
+C- Exprience - Less than 1 year months
+machine learning- Exprience - Less than 1 year months
+data science- Exprience - Less than 1 year months
+Matlab- Exprience - Less than 1 year monthsCompany Details 
+company - 
+description -"
+Data Science,"Skills â¢ Python â¢ Tableau â¢ Data Visualization â¢ R Studio â¢ Machine Learning â¢ Statistics IABAC Certified Data Scientist with versatile experience over 1+ years in managing business, data science consulting and leading innovation projects, bringing business ideas to working real world solutions. Being a strong advocator of augmented era, where human capabilities are enhanced by machines, Fahed is passionate about bringing business concepts in area of machine learning, AI, robotics etc., to real life solutions.Education Details 
+January 2017 B. Tech Computer Science & Engineering Mohali, Punjab Indo Global College of Engineering
+Data Science Consultant 
+
+Data Science Consultant - Datamites
+Skill Details 
+MACHINE LEARNING- Exprience - 13 months
+PYTHON- Exprience - 24 months
+SOLUTIONS- Exprience - 24 months
+DATA SCIENCE- Exprience - 24 months
+DATA VISUALIZATION- Exprience - 24 months
+Tableau- Exprience - 24 monthsCompany Details 
+company - Datamites
+description - â¢ Analyzed and processed complex data sets using advanced querying, visualization and analytics tools.
+â¢ Responsible for loading, extracting and validation of client data.
+â¢ Worked on manipulating, cleaning & processing data using python.
+â¢ Used Tableau for data visualization.
+company - Heretic Solutions Pvt Ltd
+description - â¢ Worked closely with business to identify issues and used data to propose solutions for effective decision making.
+â¢ Manipulating, cleansing & processing data using Python, Excel and R.
+â¢ Analyzed raw data, drawing conclusions & developing recommendations.
+â¢ Used machine learning tools and statistical techniques to produce solutions to problems."
+Data Science,"Education Details 
+ B.Tech   Rayat and Bahra Institute of Engineering and Biotechnology
+Data Science 
+
+Data Science
+Skill Details 
+Numpy- Exprience - Less than 1 year months
+Machine Learning- Exprience - Less than 1 year months
+Tensorflow- Exprience - Less than 1 year months
+Scikit- Exprience - Less than 1 year months
+Python- Exprience - Less than 1 year months
+GCP- Exprience - Less than 1 year months
+Pandas- Exprience - Less than 1 year months
+Neural Network- Exprience - Less than 1 year monthsCompany Details 
+company - Wipro
+description - Bhawana Aggarwal
+E-Mail:bhawana.chd@gmail.com
+Phone: 09876971076
+VVersatile, high-energy professional targeting challenging assignments in Machine
+PROFILE SUMMARY
+âª An IT professional with knowledge and experience of 2 years in Wipro Technologies in Machine
+Learning, Deep Learning, Data Science, Python, Software Development.
+âª Skilled in managing end-to-end development and software products / projects from inception, requirement
+specs, planning, designing, implementation, configuration and documentation.
+âª Knowledge on Python , Machine Learning, Deep Learning, data Science, Algorithms, Neural Network,
+NLP, GCP.
+âª Knowledge on Python Libraries like Numpy, Pandas, Seaborn , Matplotlib, Cufflinks.
+âª Knowledge on different algorithms in Machine learning like KNN, Decision Tree, Bias variance Trade off,
+Support vector Machine(SVM),Logistic Regression, Neural networks.
+âª Have knowledge on unsupervised, Supervised and reinforcement data.
+âª Programming experience in relational platforms like MySQL,Oracle.
+âª Have knowledge on Some programming language like C++,Java.
+âª Experience in cloud based environment like Google Cloud.
+âª Working on different Operating System like Linux, Ubuntu, Windows.
+âª Good interpersonal and communication skills.
+âª Problem solving skills with the ability to think laterally, and to think with a medium term and long term
+perspective
+âª Flexibility and an open attitude to change.
+âª Ability to create, define and own frameworks with a strong emphasis on code reusability.
+TECHNICAL SKILLS
+Programming Languages Python, C
+Libraries Seaborn, Numpy, Pandas, Cufflinks, Matplotlib
+Algorithms
+KNN, Decision Tree, Linear regression, Logistic Regression, Neural Networks, K means clustering,
+Tensorflow, SVM
+Databases SQL, Oracle
+Operating Systems Linux, Window
+Development Environments NetBeans, Notebooks, Sublime
+Ticketing tools Service Now, Remedy
+Education
+UG Education:
+B.Tech (Computer Science) from Rayat and Bahra Institute of Engineering and Biotechnology passed with 78.4%in
+2016.
+Schooling:
+XII in 2012 from Moti Ram Arya Sr. Secondary School(Passed with 78.4%)
+X in 2010 from Valley Public School (Passed with 9.4 CGPA)
+WORK EXPERINCE
+Title : Wipro Neural Intelligence Platform
+Team Size : 5
+Brief: Wiproâs Neural Intelligence Platform harnesses the power of automation and artificial intelligence
+technologiesânatural language processing (NLP), cognitive, machine learning, and analytics. The platform
+comprises three layers: a data engagement platform that can easily access and manage multiple structured and
+unstructured data sources; an âintent assessment and reasoningâ engine that includes sentiment and predictive
+analytics; and a deep machine learning engine that can sense, act, and learn over time. The project entailed
+automating responses to user queries at the earliest. The Monster Bot using the power of Deep Machine Learning,
+NLP to handle such queries. User can see the how their queries can be answered quickly like allL1 activities can be
+eliminated.
+Entity Extractor -> This involves text extraction and NLP for fetching out important information from the text like
+dates, names, places, contact numbers etc. This involves Regex, Bluemix NLU apiâs and machine learning using
+Tensor flow for further learning of new entities.
+Classifier ->This involves the classifications of classes, training of dataset and predicting the output using the SKLearn
+classifier (MNB, SVM, SGD as Classifier) and SGD for the optimization to map the user queries with the best
+suited response and make the system efficient.
+NER: A Deep Learning NER Model is trained to extract the entities from the text. Entities like Roles, Skills,
+Organizations can be extracted from raw text. RNN(LSTM) Bidirectional model is trained for extracting such entities
+using Keras TensorFlow framework.
+OTHER PROJECTS
+Title : Diabetes Detection
+Brief : Developed the software which can detect whether the person is suffering from Diabetes or not and got the third
+prize in it.
+TRAINING AND CERTIFICATIONS
+Title: Python Training, Machine Learning, Data Science, Deep Learning
+Organization: Udemy, Coursera (Machine Learning, Deep Learning)
+Personal Profile
+Fatherâs Name :Mr. Tirlok Aggarwal
+Language Known : English & Hindi
+Marital Status :Single
+Date of Birth(Gender):1993-12-20(YYYY-MM-DD) (F)
+company - Wipro
+description - Developing programs in Python.
+company - Wipro
+description - Title : Wipro Neural Intelligence Platform
+Team Size : 5
+Brief: Wiproâs Neural Intelligence Platform harnesses the power of automation and artificial intelligence
+technologiesânatural language processing (NLP), cognitive, machine learning, and analytics. The platform
+comprises three layers: a data engagement platform that can easily access and manage multiple structured and
+unstructured data sources; an âintent assessment and reasoningâ engine that includes sentiment and predictive
+analytics; and a deep machine learning engine that can sense, act, and learn over time. The project entailed
+automating responses to user queries at the earliest. The Monster Bot using the power of Deep Machine Learning,
+NLP to handle such queries. User can see the how their queries can be answered quickly like allL1 activities can be
+eliminated.
+Entity Extractor -> This involves text extraction and NLP for fetching out important information from the text like
+dates, names, places, contact numbers etc. This involves Regex, Bluemix NLU apiâs and machine learning using
+Tensor flow for further learning of new entities.
+Classifier ->This involves the classifications of classes, training of dataset and predicting the output using the SKLearn
+classifier (MNB, SVM, SGD as Classifier) and SGD for the optimization to map the user queries with the best
+suited response and make the system efficient.
+NER: A Deep Learning NER Model is trained to extract the entities from the text. Entities like Roles, Skills,
+Organizations can be extracted from raw text. RNN(LSTM) Bidirectional model is trained for extracting such entities
+using Keras TensorFlow framework.
+company - Wipro Technologies
+description - An IT professional with knowledge and experience of 2 years in Wipro Technologies in Machine
+Learning, Deep Learning, Data Science, Python, Software Development.
+âª Skilled in managing end-to-end development and software products / projects from inception, requirement
+specs, planning, designing, implementation, configuration and documentation.
+âª Knowledge on Python , Machine Learning, Deep Learning, data Science, Algorithms, Neural Network,
+NLP, GCP.
+âª Knowledge on Python Libraries like Numpy, Pandas, Seaborn , Matplotlib, Cufflinks.
+âª Knowledge on different algorithms in Machine learning like KNN, Decision Tree, Bias variance Trade off,
+Support vector Machine(SVM),Logistic Regression, Neural networks.
+âª Have knowledge on unsupervised, Supervised and reinforcement data.
+âª Programming experience in relational platforms like MySQL,Oracle.
+âª Have knowledge on Some programming language like C++,Java.
+âª Experience in cloud based environment like Google Cloud.
+âª Working on different Operating System like Linux, Ubuntu, Windows.
+âª Good interpersonal and communication skills.
+âª Problem solving skills with the ability to think laterally, and to think with a medium term and long term
+perspective
+âª Flexibility and an open attitude to change.
+âª Ability to create, define and own frameworks with a strong emphasis on code reusability."
+Data Science,"Personal Skills â¢ Ability to quickly grasp technical aspects and willingness to learn â¢ High energy levels & Result oriented. Education Details 
+January 2018 Master of Engineering Computer Technology & Application Bhopal, Madhya Pradesh Truba Institute of Engineering & Information Technology
+January 2010 B.E. computer science Bhopal, Madhya Pradesh RKDF Institute of Science and Technology College of Engineering
+January 2006 Polytechnic Information Technology Vidisha, Madhya Pradesh SATI Engineering College in Vidisha
+January 2003 M.tech Thesis Detail  BMCH School in Ganj basoda
+Data science 
+
+I have six month experience in Data Science. Key Skills: - Experience in Machine Learning, Deep Leaning, NLP, Python, SQL, Web Scraping Good knowledge in computer subjects and ability to update
+Skill Details 
+Experience in Machine Learning, Deep Learning, NLP, Python, SQL, Web Crawling, HTML,CSS.- Exprience - Less than 1 year monthsCompany Details 
+company - RNT.AI Technology Solution
+description - Text classification using Machine learning Algorithms with python.
+Practical knowledge of Deep learning algorithms such as Â Recurrent Neural Networks(RNN).
+Develop custom data models and algorithms to apply to dataset
+Experience with Python packages like Pandas, Scikit-learn, Tensor Flow, Numpy, Matplotliv, NLTK.
+Comfort with SQL, Â MYSQL
+Sentiment analysis.
+Â Apply leave Dataset using classification technique like Tf--idf , LSA with cosine similarity using Machine learning Algorithms.
+Web crawling using Selenium web driver and Beautiful Soup with python.
+company - Life Insurance Corporation of India Bhopal
+description - Ã¼Â Explaining policy features and the benefits
+Ã¼ Updated knowledge of life insurance products and shared with customers"
+Data Science,"Expertise â Data and Quantitative Analysis â Decision Analytics â Predictive Modeling â Data-Driven Personalization â KPI Dashboards â Big Data Queries and Interpretation â Data Mining and Visualization Tools â Machine Learning Algorithms â Business Intelligence (BI) â Research, Reports and Forecasts Education Details 
+ PGP in Data Science  Mumbai, Maharashtra Aegis School of data science & Business
+ B.E. in Electronics & Communication Electronics & Communication Indore, Madhya Pradesh IES IPS Academy
+Data Scientist 
+
+Data Scientist with PR Canada
+Skill Details 
+Algorithms- Exprience - 6 months
+BI- Exprience - 6 months
+Business Intelligence- Exprience - 6 months
+Machine Learning- Exprience - 24 months
+Visualization- Exprience - 24 months
+spark- Exprience - 24 months
+python- Exprience - 36 months
+tableau- Exprience - 36 months
+Data Analysis- Exprience - 24 monthsCompany Details 
+company - Aegis school of Data Science & Business
+description - Mostly working on industry project for providing solution along with Teaching Appointments: Teach undergraduate and graduate-level courses in Spark and Machine Learning as an adjunct faculty member at Aegis School of Data Science, Mumbai (2017 to Present)
+company - Aegis school of Data & Business
+description - Data Science Intern, Nov 2015 to Jan 2016
+
+Furnish executive leadership team with insights, analytics, reports and recommendations enabling effective strategic planning across all business units, distribution channels and product lines.
+
+â Chat Bot using AWS LEX and Tensor flow  Python
+The goal of project creates a chat bot for an academic institution or university to handle queries related courses offered by that institute. The objective of this task is to reduce human efforts as well as reduce man made errors. Even by this companies handle their client 24x7. In this case companies are academic institutions and clients are participants or students.
+â Web scraping using Selenium web driver   Python
+The task is to scrap the data from the online messaging portal in a text format and have to find the pattern form it.
+â Data Visualization and Data insights   Hadoop Eco System, Hive, PySpark, QlikSense
+The goal of this project is to build a Business Solutions to a Internet Service Provider Company, like handling data which is generated per day basis, for that we have to visualize that data and find the usage pattern form it and have a generate a reports.
+â Image Based Fraud Detection   Microsoft Face API, PySpark, Open CV
+The main goal of project is Recognize similarity for a face to given Database images. Face recognition is the recognizing a special face from set of different faces. Face is extracted and then compared with the database Image if that Image recognized then the person already applied for loan from somewhere else and now hiding his or her identity, this is how we are going to prevent the frauds in the initial stage itself.
+â Churn Analysis for Internet Service Provider   R, Python, Machine Learning, Hadoop
+The objective is to identify the customer who is likely to churn in a given period of time; we have to pretend the customer giving incentive offers.
+â Sentiment Analysis   Python, NLP, Apache Spark service in IBM Bluemix.
+This project is highly emphasis on tweets from Twitter data were taken for mobile networks service provider to do a sentiment analysis and analyze whether the expressed opinion was positive, negative or neutral, capture the emotions of the tweets and comparative analysis.
+
+Quantifiable Results:
+â Mentored 7-12 Data Science Enthusiast each year that have all since gone on to graduate school in Data Science and Business Analytics.
+â Reviewed and evaluated 20-40 Research Papers on Data Science for one of the largest Data Science Conference called Data Science Congress by Aegis School of Business Mumbai.
+â Heading a solution providing organization called Data Science Delivered into Aegis school of Data Science Mumbai and managed 4-5 live projects using Data Science techniques.
+â Working for some social cause with the help of Data Science for Social Goods Committee, where our team developed a product called ""Let's find a missing Child"" for helping society.
+company - IBM India pvt ltd
+description - Mostly worked on blumix and IBM Watson for Data science."
+HR,"TECHNICAL SKILLS â¢ Typewriting â¢ TORA â¢ SPSSEducation Details 
+January 2017 MBA  Chidambaram, Tamil Nadu SNS College of Engineering
+January 2014 HSC   at SAV Higher Secondary School
+ MBA   SNS College of Engineering
+ SSLC Finance  at Kamaraj Matriculation School
+HR 
+
+
+Skill Details 
+Human resource, Finance- Exprience - Less than 1 year monthsCompany Details 
+company - 
+description -"
+HR,"I.T. Skills â¢ Windows XP, Ms Office (Word, Excel: Look-ups; Pivot table; other basic functions ; Power Point) â¢ Saral Payment Package- payroll software â¢ Internet ApplicationsEducation Details 
+January 2006 Bachelor in Hospitality Management International Hospitality Management  Queen Margaret University Edinburg
+January 2006 diploma Hotel Management  International Institute of Hotel Management
+HR 
+
+
+Skill Details 
+Hr Management- Exprience - Less than 1 year monthsCompany Details 
+company - Atri Developers
+description - â¢ HR Payroll Statutory Compliance Performance Management
+company - 
+description - Employee Relations and Administration: Creating industry specific Policies, Procedure, Forms, Formats, Letters, Checklists etc
+
+Payroll Management: Salary restructuring to process payroll of 600 employees.
+â¢ Validation of all input (Attendance, Leaves, and Salaries) before starting salary process.
+â¢ Processing accurate & error free salary of employees.
+â¢ Responsible for compensation and benefits administration.
+â¢ Coordinate with Accounts team for salary processing.
+â¢ Attendance & Leave record management
+â¢ Assuring prompt and satisfactory resolution of payroll related queries of all employees.
+
+Statutory Compliance Management:
+â¢  Manage various statutory compliance requirements (PF, ESIC, PT, Gratuity, TDS etc calculations, deduction, payment and return filing.
+â¢ Generate statutory reports like Form 16, Form 24Q. Conducting session with employees on Statutory Policies and procedure, compliance related topics.
+â¢ Shops and Commercial Establishments Act (S&E)
+â¢ The Payment of Gratuity Act 1972
+Recruitment and Selection: Handling recruitment like job posting in naukri portal and coordination. Create annual manpower plan and budget. Screen and schedule preliminary interview. Arrange for employee orientation. Handling joining formalities and salary account opening formalities.
+
+Performance Management: End to end facilitation of PMS starting from creating Job Description & Appraisal Forms to Disbursement of Letters. KRA setting, Mid-year reviews, Annual reviews, handling all appraisal activities (360 Degree)
+
+Training and Development: Conduct training need analysis and arrange various training session.
+
+Employee engagement and  Employee Welfare: Creation and deployment  of Sales  Rewards and Recognition Schemes, Periodic Interactive sessions like Monthly Birthday Celebration, Annual Day, Diwali Dhamaka, Offsite etc.
+Working on Saral Payment Package- payroll software as well as on excel
+Assisting MD in HR works, offering suggestions and answering employee queries on payroll compliance related issues, other benefits (insurance, medical, reimbursement, ), full & final settlement of resigned employees."
+HR,"Education Details 
+ BA   mumbai University
+HR 
+
+
+Skill Details 
+Hr Operations- Exprience - Less than 1 year monthsCompany Details 
+company - Mumbai Monorail
+description -"
+HR,"Education Details 
+June 2012 to May 2015 B.A Economics Chennai, Tamil Nadu Sdnbvc
+Hr 
+
+
+Skill Details 
+Company Details 
+company - Anything IT Solution
+description - Hr"
+HR,"Education Details 
+ BBA   lovely professional university
+HR 
+
+
+Skill Details 
+Communication- Exprience - 6 monthsCompany Details 
+company - 
+description -"
+HR,"Education Details 
+ MBA   ACN College of engineering & mgt
+HR 
+
+
+Skill Details 
+Company Details 
+company - HR Assistant
+description -"
+HR,"KEY SKILLS: â¢ Computerized accounting with tally â¢ Sincere & hard working â¢ Management accounting & income tax â¢ Good communication & leadership â¢ Two and four wheeler driving license â¢ Internet & Ecommerce management COMPUTER SKILLS: â¢ C Language â¢ Web programing â¢ Tally â¢ Dbms Education Details 
+June 2017 to June 2019 Mba Finance/hr India Mlrit
+June 2014 to June 2017 Bcom Computer Hyderabad, Telangana Osmania university
+June 2012 to April 2014 Inter MEC India Srimedhav
+Hr 
+
+Nani
+Skill Details 
+accounting- Exprience - 6 months
+DATABASE MANAGEMENT SYSTEM- Exprience - 6 months
+Dbms- Exprience - 6 months
+Management accounting- Exprience - 6 months
+Ecommerce- Exprience - 6 monthsCompany Details 
+company - Valuelabs
+description - They will give the RRF form the required DLT then the hand over to RLT then scrum master will take the form from the RLT then scrum master will give the forms to trainee which we can work on the requirement till the candidate receive the offer from the company"
+HR,"Training in Special Education (Certificate Course) Education Details 
+July 2016 to October 2018 M.Sc Psychology with specialization in Organizational Behaviour Malappuram, Kerala Calicut University
+July 2013 to March 2016 BSc Psychology Thrissur Prajyoti Niketan College
+HR 
+
+
+Skill Details 
+Company Details 
+company - 
+description - I have done a 30 days internship in the HR department of Foster Hot Breads, KINFRA, Malappuram, Kerala and I have also done a 60 days internship at Santhwana Institute of Counselling and Psychotherapy, Cochin, Kerala as Counsellor"
+HR,"Computer Knowledge: â¢ Proficient in basic use of MS office â¢ Microsoft Dynamics AX software â¢ SAIBA softwareEducation Details 
+ MBA   Distance education Bharathiar University
+ BE   PA College of Engineering and Technology
+ HSC   R.V.G. Hr Sec School
+ SSC   G.Hr.Sec School
+HR 
+
+Admin in Bharat
+Skill Details 
+DYNAMICS- Exprience - 6 months
+DYNAMICS AX- Exprience - 6 months
+MICROSOFT DYNAMICS- Exprience - 6 months
+MICROSOFT DYNAMICS AX- Exprience - 6 months
+MS OFFICE- Exprience - 6 monthsCompany Details 
+company - Sri Ramesh Gaarment
+description - Tirupur
+
+Administration as well as clients service
+Here corporate companies only insured so that knowledge gathered about
+Garments, spinning mills
+
+â¢ FEB 2018 to Still: Sri Ramesh Gaarment Tirupur.
+
+HR Activities
+Attendance maintenance, Time cards maintenance,
+Staffs and labors individual records maintenance
+
+Project:
+â¢ Advanced automobile collision avoidance and blackbox in CAR"
+HR,"SOFTWARE SKILLS: â¢ General Computer Proficiency â¢ Program Langages known C, C+, Java, Web Programming â¢ Tools & Software know MATLAB. DBMS KEY STRENGTHS: â¢ Posse's Good communication and analytic skills. â¢ Positive thinking. Sincere, Hard work, Honesty, Responsibility. â¢ Enthusiastic to learn new skills & take up new tasks. â¢ Self - motivated. â¢ Ready to accept challenges Education Details 
+January 2014 to January 2017 BE in computer science and engineering computer science engineering  Adichunchanagiri institute of technology chikmagalur
+HR 
+
+
+Skill Details 
+DATABASE MANAGEMENT SYSTEM- Exprience - 6 months
+DBMS- Exprience - 6 months
+JAVA- Exprience - 6 months
+MATLAB- Exprience - 6 monthsCompany Details 
+company - Yours Truly
+description - Jayashree H .K)"
+Advocate,"TECHNICAL QUALIFICATIONS: â¢ Windows, Ms. OfficeEducation Details 
+ LL.B  Guwahati, Assam University Law College, Guwahati University
+ B.Sc  Jagiroad, ASSAM, IN Jagiroad College
+    Morigaon College
+Advocate 
+
+Advocate - Gauhati High Court
+Skill Details 
+Company Details 
+company - Gauhati High Court
+description - of the Gauhati High Court and other subordinate Courts and Tribunals and Statutory Bodies in Guwahati from 2008. Numerous experiences of Civil, Criminal cases, cases under consumer forum.
+â¢ Handling a good number of Civil as well as Criminal Matters in District & Sessions Judge Court, Judge Court, C.J.M. Court, and Consumer Forum & also in the High Court.
+â¢ Working as Executive (Legal) at Hindustan Paper Corporation Limited (A Govt. of India Enterprise), Nagaon Paper Mill since Jan '2012.
+STRENGTH: 
+â¢ Adaptability: A penchant to adapt to the conditions & level of the environment accordance with the requirement of the given situation.
+â¢ Interpersonal: An extrovert to the core, prefer to interact with people of all walks of life and varying strata of society. Ability to quickly establish rapport with others.
+â¢ Team Work: Enjoy being a part of a group & achieve combined goals.
+ROLES AND RESPONSIBILITIES AT HPC LTD 
+â¢ Assisting in briefing counsels on matters relating to Nagaon Paper Mill, Cachar Paper Mill and also Nagaland Pulp and Paper Corporation Ltd.
+â¢ The task of legal vetting in all NIBs/NITs terms and conditions etc.
+â¢ Providing Legal views to protect the interest of the Corporation.
+â¢ Assisting in formulation and drafting of all Disciplinary matters.
+â¢ Liaisoning with all local bodies and also other forums."
+Advocate,"Education Details 
+ B.Com, LL.B.,   University of Clacutta, University of Burdwan
+ADVOCATE 
+
+
+Skill Details 
+Taxation matters Income Tax GST P Tax Accounts- Exprience - Less than 1 year months
+Filing of Income Tax Returns GST Returns e-TDS AIR and more- Exprience - Less than 1 year monthsCompany Details 
+company - own practice
+description - 1. Drafting and preparation of plaint, Accounts and move before relevant Authority to hear the cases"
+Advocate,"Education Details 
+ LLB.   Dibrugarh University
+Advocate 
+
+
+Skill Details 
+Legal.- Exprience - Less than 1 year monthsCompany Details 
+company - Legal.
+description - â¢ Advocate"
+Advocate,"Education Details 
+November 2016 to January 2019 Llm Masters in Law Hyderabad, Telangana Sultan Ul Uloom College Of Law
+September 2011 to May 2016 BA.llb Bachelors in Law Hyderabad, Telangana Osmania University PG College Of Law
+Advocate 
+
+Experienced in Litigation, Recently Acquired Masters Degree in Law
+Skill Details 
+Microsoft word- Exprience - Less than 1 year months
+litigation- Exprience - Less than 1 year months
+Legal Research- Exprience - Less than 1 year months
+Contracts- Exprience - Less than 1 year months
+Internet Savvy- Exprience - Less than 1 year months
+Drafting- Exprience - Less than 1 year monthsCompany Details 
+company - LRC Office
+description - â¢ Working under Senior Advocate L Ravichander in the High Court of Telangana.
+â¢ Experience in drafting
+â¢ Legal Correspondence"
+Advocate,"SKILLS â¢ Knows English as native speaker (IELTS Overall 8; Listening 8, Reading 8, Writing 7 and Speaking 8.5); Hindi with bilingual proficiency and Punjabi as native speaker. â¢ Able to communicate clearly and concisely with people of diverse backgrounds and levels of authority. â¢ Exceptional knowledge of administrative procedures, evidence rules and trials. â¢ Can maintain a professional attitude with peers, co-workers and clients at all times. â¢ Focused and driven to always meet deadlines for pretrial procedures, trials and appellate briefings by effectively utilizing resources. â¢ A Microsoft Certified Systems Engineer (2008) and very much Competent in Windows and Word processing software Education Details 
+July 2009 to May 2012 Bachelor's Laws Bikaner, Rajasthan Maharaja Ganga Singh University
+August 2008 to November 2008 Microsoft Certified Systems Engineer Networking Chandigarh 
+July 2005 to April 2008 Bachelor's of Science Bio-Informatics Chandigarh, Chandigarh Panjab University
+Advocate 
+
+Newcomer Indian Advocate
+Skill Details 
+Administration- Exprience - 72 months
+Legal Research- Exprience - 72 months
+Microsoft Office- Exprience - 72 months
+Drafting- Exprience - 72 monthsCompany Details 
+company - District Courts
+description - Key Features
+
+â¢ Licensed Advocate in practice from 16-Aug-2012 (Bar Council of Punjab & Haryana, Chandigarh).
+â¢ Admitted to practice at District Courts, Mansa since 18-Aug-2012.
+â¢ Successfully passed the All India Bar Examination (AIBE) conducted by Bar Council of India (BCI) in September, 2013.
+â¢ Lead/Sole Counsel for plaintiff and respondents in number of criminal/civil trials.
+â¢ Since 2012, have prepared and prosecuted to conclusion, either by trial or settlement, number of claim cases involving personal injury or death cases.
+â¢ Working on the Panel of District Legal Services Authority, Mansa run under the supervision of National Legal Services Authority, India.
+â¢ Former Co-Opted Member Administrative Committee, Punjab.
+â¢ Former Joint Secretary at District Bar Association, Mansa (2017-18).
+
+Job Duties
+
+â¢ Advice clients of their legal rights and all matters related to law.
+â¢ Plead clients' cases which include various International companies, before courts of law, forums, tribunals and boards.
+â¢ Researching legal precedents, gathering evidence and trials of criminal, Injury and death compensation claims and others.
+â¢ Draw up legal documents such as bail petitions, appeals, divorces and contracts etc.
+â¢ Negotiates settlements of civil disputes.
+â¢ Act as mediator, conciliator, local commissioner or arbitrator as per Court orders
+â¢ Managing a private practice for more than 6 years, including all aspects of administration and management functions, controlling costs and achieving objectives related to the practice of law."
+Advocate,"QUALIFICATION: Introduction to Computer EXTRAEducation Details 
+January 2001 to January 2003 Master Law Chennai, Tamil Nadu Dr.Ambedkar Law University
+January 1998 to January 2001 Bachelor Law Chennai, Tamil Nadu Dr. Ambedkar Law University
+January 1995 to January 1998 Bachelor English Literature Tirunelveli, Tamil Nadu Manonmaniam Sundaranar university
+Advocate 
+
+Advocate
+Skill Details 
+Company Details 
+company - Practiced
+description - at
+
+* High Court of Judicature at Madras, India
+
+* City Civil Court, Chennai
+
+* Debt Recovery Tribunal, Chennai
+
+* Consumer Forums, Chennai
+
+* Labour Courts
+
+* Small Causes Courts
+
+* Rent control Courts
+* Legal advisor for Christian Institute of Management, Chennai in 2016
+* Legal Advisor for Ruah church, Chennai and NESSA Trust till 2018"
+Advocate,"Skills: Natural Languages: Proficient in English, Hindi and Marathi. Computer skills: Proficient with MS-Office, Internet operation.Education Details 
+January 2015 to January 2018 LLB Law Mumbai, Maharashtra Mumbai university
+January 2015 B.M.M  Mumbai, Maharashtra S.K.Somaiya College, Mumbai University
+ H.S.C   Asmita Girls junior College, Maharashtra Board
+ S.S.C Vidya Bhawan  Maharashtra Board
+Advocate 
+
+Llb student and Journalist
+Skill Details 
+Company Details 
+company - Criminal lawyer (law firm)
+description -"
+Advocate,"Skills Legal Writing Efficient researcher Legal Education Family Law Criminal Defence Environment law and litigation Business legal issue Banking Law and commercial lawEducation Details 
+January 2014 LLM Criminology Pune, Maharashtra University of Pune
+January 2012 LLB Law Pune, Maharashtra University of Pune
+January 2012 Diploma Labour Law Pune, Maharashtra University of Pune
+Advocate 
+
+Advocate
+Skill Details 
+LEGAL WRITING- Exprience - 6 months
+LITIGATION- Exprience - 6 monthsCompany Details 
+company - Family, Criminal in District and Session Court
+description - Legal consultancy services for
+Co-operative Banks, Scheduled Banks and Private Banks
+Clients
+Federal Bank (Chinchwad, Pune)
+Bharat Co-Operative Bank (Chinchwad, Pune)
+ICICI Bank
+
+Scope of work
+Finalising Loan Agreements,
+Mortgage agreement, Release Deed  and Notice of Intimation,
+Title Deed, Search Report
+DRT cases
+Legal notices for recovery of dues,
+Filing Summary suits
+Paper Notice,
+Power of Attorney
+Indemnity bond
+
+Family Law
+Legal Consultancy and representation for matters relating to Family disputes such as Marriage and Divorce, Succession, Adoption etc.
+Lok Adalat
+Panel Judicial Member - Four Times"
+Advocate,"Good grasping quality and skillful work Education Details 
+March 2013 to March 2018 B. A. LL. B. Law Solapur, Maharashtra Solapur University
+Advocate 
+
+
+Skill Details 
+Good knowledge of typing as well as many other activities- Exprience - Less than 1 year monthsCompany Details 
+company - District and Session court of solapur
+description - Forward thinking individual with refined interpersonal and multitasking skills. Looking to join a progressive organization to provide assistance in Legal work.
+company - District and Session court of solapur
+description - Provide legal assistance in legal work"
+Advocate,"â¢ Hard working â¢ Quick learnerEducation Details 
+June 2014 to May 2017 LLB LAW Mumbai, Maharashtra mumbai university
+January 2014 B.Com Commerce Mumbai, Maharashtra Mumbai university
+January 2011 HSC   Maharashtra board
+January 2009 SSC   Maharashtra board
+Advocate 
+
+
+Skill Details 
+Company Details 
+company - The vidishtra
+description -"
+Java Developer,"Education Details 
+August 2010 to May 2017 BE Electronics & Communication Jabalpur, Madhya Pradesh Takshshila institute of technology
+Java developer 
+
+
+Skill Details 
+Java, Javascript,- Exprience - 6 monthsCompany Details 
+company - Wab It Softwere Pvt.  Ltd.
+description - Jr. Java Developer"
+Java Developer,"Technical Skills (Trained / Project Acquired Skills) â¢ Languages Known: C, C++, J2EE, Spring, Hibernate. â¢ Testing: Functional Testing, Manual Testing. â¢ Operating Systems: Windows & Linux. â¢ Packages: MS-office. â¢ Databases: My SQL & PostgreSQL.Education Details 
+January 2013 to January 2017 B.E Computer Science and Engineering  RTMNU University - Jhulelal Institute of Technology
+January 2011 to January 2013 HSC  Nagpur, Maharashtra Maharashtra State Board - Dayanand Arya Kanya Junior College
+January 2010 to January 2011 SSC  Nagpur, Maharashtra Maharashtra State Board
+Java Developer 
+
+Java Developer - Inouvelle Ventures Private Limited
+Skill Details 
+J2EE- Exprience - 17 months
+C++- Exprience - 6 months
+DATABASES- Exprience - 6 months
+FUNCTIONAL TESTING- Exprience - 6 months
+LINUX- Exprience - 6 monthsCompany Details 
+company - Inouvelle Ventures Private Limited
+description - Nagpur.
+1.   Project name: Stock Management System		December 2017 - Till Date
+Language of implementation: Angular (Frontend), JAVA - J2EE, spring, Hibernate Framework (Backend)
+& PostgresSql Database.
+Role: Java Developer
+Operating system: Windows XP/07/08
+Description: Stock management System is Specially Developing for the Medicinal Market. This software is developing to keep the track of medicines, ailments, surgical Equipments, & also to keep the track of Wholesalers, Retailers, Employees, & Customers of the Company. Stock management system is the practice of ordering, storing, tracking, and controlling
+inventory. Debtor invoicing software helps small businesses and freelancers keep track of company assets   .. Stock
+management may also be called stock control, inventory management or inventory control.
+company - Inouvelle Ventures Private Limited
+description - Project Profile
+company - Inouvelle Ventures Private Limited
+description - Language of implementation: Angular (Frontend), JAVA - J2EE, spring, Hibernate Framework (Backend)
+& PostgresSql Database.
+Role: Java Developer, Manual Testing.
+Operating system: Windows XP/07/08
+Description: This Project is done for the Oldest Printing Press in Nagpur. The proposed web based Printing Press
+Management System designed according to user and system requirement to fulfil the existing problems. This system offers the products and services that enhance organization growth, efficiency, and profitability."
+Java Developer,"TECHNICAL SKILLS Skills: Java, SQL, PL/SQL, C, C++, BootStrap, JSP, Ext JS Operating Systems: Windows Tools: Toad, Eclipse, SoapBox, Postman Databases: Oracle, MS-SQL, MS-Access, MS-ExcelEducation Details 
+January 2017 B.E. Computer Technology Gondia, MAHARASHTRA, IN Manoharbhai Patel Institute of Engineering and Technology
+ HSC  Gondia, MAHARASHTRA, IN S.M.P. Science College
+Java Developer 
+
+Java Developer - Xoriant Solutions Pvt Ltd
+Skill Details 
+Company Details 
+company - Xoriant Solutions Pvt Ltd
+description - Pune
+Period                Sept' 2017 to till date
+Role                  Java Developer
+Description           ResRent is a team responsible for the development of various
+modules for Hertz. They are responsible for the development of screens in the portfolios they look after, and act as a
+primary control function; developing webservices to ensure it can
+be hit by XML and JSON. We build various modules which are
+inbuilt in Hertz to provide interfaces for end users in their tasks.
+Tools                 Eclipse, TOAD, SoapBox, Postman
+Responsibilities      - Develop module from Backend to Middleware to Frontend.
+- Bugs fixing and proactive developing of enhancements
+- Resolve Application incidents within defined UCs & creating
+different Task ticket as well.
+- Debug and provide solution for workflow.
+- Resolving DB issues and providing technical support to BAs.
+- Keeping track of deployments and effect of same on ongoing
+jobs
+- Contribution towards automation of daily activities and process
+based organization
+- On-time, within-budget delivery meeting customers' quality
+expectations.
+- Maintain knowledge base of domain, known defects and issues,
+processes and development techniques.
+company - Xoriant Solutions Pvt Ltd
+description - Strong communication, collaboration & team building skills with proficiency at grasping
+new technical concepts quickly and utilize the same in a productive manner.
+â Experience in development in Web application.
+â Resolve project related issues in minimal time.
+â Able to communicate effectively with multifunctional teams, programmers and technical staff at all levels.
+â Good knowledge of Java, Sql, Ext JS, JSP, XML, Web services.
+â Good interpersonal & analytical skills with proven abilities in resolving the complex
+software issue."
+Java Developer,"TECHNICAL STRENGTHS Computer Language Java/J2EE, Swift, HTML, Shell script, MySQL Databases MySQL Tools SVN, Jenkins, Hudson, Weblogic12c Software Android Studio, Eclipse, Oracle, Xcode Operating Systems Win 10, Mac (High Sierra) Education Details 
+June 2016 B.E. Information Technology Goregaon, MAHARASHTRA, IN Vidyalankar Institute of Technology
+May 2013   Mumbai, Maharashtra Thakur Polytechnic
+May 2010   Mumbai, Maharashtra St. John's Universal School
+Java developer 
+
+Java developer - Tech Mahindra
+Skill Details 
+JAVA- Exprience - 21 months
+MYSQL- Exprience - 21 months
+DATABASES- Exprience - 17 months
+J2EE- Exprience - 17 months
+ANDROID- Exprience - 6 monthsCompany Details 
+company - Tech Mahindra
+description - Team Size: 5
+Environment: Java, Mysql, Shell script.
+Webserver: Jenkins.
+Description: OR-Formatter is an application which takes the input file as Geneva Modified File GMF from Geneva server and reads the data to generate Bill backup and Bill Invoices for Client customers of BT. These invoices would be sent across to all the clients after billing.
+Contribution:
+â¢	Played the role of Java developer involved in applying change request to current modules.
+â¢	Worked on requirement analysis and development for the user stories and also preformed dev unit testing for the user stories.
+â¢ Handled E2E issues and fixing bugs.
+â¢	Prepare required program level and user-level documentation.
+company - Tech Mahindra
+description - Team Size: 5
+Environment: Java EJB, Mysql, Shell script.
+Webserver: Weblogic12c Server, Jenkins.
+Description: STAA is an encapsulation middleware layer, acting as an interface between client's operational support systems and Legacy systems. It transforms the legacy data into various formats such as TLV. Input is in form xml/http to STAA where validations are done and the response is sent to the back end systems where back end systems are CSS and COSMOSS Databases. The business methods deployed as EJBs on WebLogic Server shared across various market facing units of client.
+Contribution:
+â¢	Played the role of Java developer involved in creating services using Java/J2EE.
+â¢	Worked on requirement analysis and development for the user stories and also preformed dev unit testing for the user stories.
+â¢ Handled E2E issues and fixing bugs.
+â¢	Worked in Migration from java 1.6 to java 1.8."
+Java Developer,"Education Details 
+January 2013 Master of Engineering Information Technology Pune, Maharashtra M.I.T
+January 2005 Bachelor of Engineering Information Technology Pusad, Maharashtra Amravati University
+January 2001   Pusad, Maharashtra P. N. Junior College
+January 1999 S.S.C  Pusad, Maharashtra K.D. High-School
+Java Developer 
+
+Java Developer - Maxgen Technologies
+Skill Details 
+Company Details 
+company - Maxgen Technologies
+description - Currently working in Infrasoft Technologies, Andheri as a Java Developer.
+company - MIS Generation of Tata Sky and Tata Power
+description - COURSES DONE: Android -Mobile App Development, Technologies in Java-Core Java,
+Advance Java, JSF, Hibernate, Spring at NIIT in 2015-16.
+
+ANDROID PROJECT: Location Detector of Computing and Mobile Devices. (Android)
+
+ME PROJECT: Data Deduplication. My projects works to reduce redundant data from the system and free up the memory. It stores unique copy of data and for more location with same data with the help of pointers can access the data. (Java)
+
+SUBJECTS TAUGHT:
+C language, Core Java, Object Oriented Programming (OOT/C++), Database, PPS (Programming and problem solving), AD (Advance Database), IAS (Information Assurance and security), Android
+
+PROGRAMMING SKILL: C, C++, Java, Android.
+DATABASE HANDLED:
+MS Access, SQL, Oracle
+
+NATIONAL CONFERENCE: 1. paper presented on ""A secure cipher index over encrypted character data in database."" On dated 28-29 April 2011 at Pimpri chinchwad college of engineering, Pune."
+Java Developer,"Education Details 
+ BE IT   pjlce
+Java Developer 
+
+Java Developer
+Skill Details 
+c++- Exprience - Less than 1 year months
+c- Exprience - Less than 1 year months
+JAVA- Exprience - Less than 1 year months
+DS- Exprience - Less than 1 year months
+Jdbc- Exprience - 24 months
+Hibernate- Exprience - Less than 1 year months
+Java J2Ee- Exprience - Less than 1 year months
+Javascript- Exprience - 6 months
+JQuery- Exprience - 6 months
+Ajax- Exprience - 6 monthsCompany Details 
+company - Almighty tech pvt ltd nagpur
+description - 1. As a Java Developer.
+â ORGANISATION: Almighty tech pvt ltd Nagpur
+â DESIGNATION.: Java Developer.
+â DURATION.: From 1st jan 2018
+â Notice Period: 15 days
+JOB RESPONSIBILITIES
+â Resolve Bugs
+â Develop project as per user requirement.
+
+KNOWLEDGE ABOUT:-
+â Programming language C, C++, DS, Java(Swing, JDBC, J2EE) java script,jquery,Ajax
+â Ms office, Excel."
+Java Developer,"TECHNICALSKILLS SpringMVC, Hibernate, JDBC, Java, J2EE, AzureWeb SunTechnologies Services, JSP, Struts, Servlet, RestApi. Scripting JavaScript, AJAX, HTML, JSON. OpenSourceTechnologies PHP. Database MsSQL, MySQL, Oracle. WebServers ApacheTomcatServer. Internettechnologiesand OnesignalWebPushNotifications, AzurewebServices, frameworks IONIC, HTML, JSON OperatingSystem WindowsServer2012R2, WinXP/7/8.1/10, Linux, Mac OS Education Details 
+August 2013 to July 2016 BE Computer Engineering Nashik, Maharashtra Late G.N. Sapkal COE Nashik
+July 2009 to June 2013 Diploma Computer technology Nashik, Maharashtra K K Wagh Polytechnic  Nashik
+Java developer 
+
+Java Developer
+Skill Details 
+AJAX- Exprience - 12 months
+DATABASE- Exprience - 24 months
+HTML- Exprience - 24 months
+J2EE- Exprience - 6 months
+JAVA- Exprience - 24 months
+Spring MVC- Exprience - 12 months
+Ionic 3- Exprience - 6 months
+Angular JS- Exprience - 6 months
+Spring- Exprience - Less than 1 year months
+Java- Exprience - Less than 1 year monthsCompany Details 
+company - Replete business solutions pvt ltd
+description - Working as Java developer in spring MVC, MySQL, MsSql, Java, J2EE, Ajax, Javascript, ionic 3 framework, angular js etc. Technologies."
+Java Developer,"Operating Systems Windows XP, 7, 10. Tools/Packages Visual Basic 6.0, UML, Packet Tracer Web technologies Core java, Advance java, JSP, Hibernate, Spring Languages known C, C++ Databases SQL AREAS OF INTEREST â¢ Software Development â¢ Programming Academic Projects Details Diploma: Title: Banking Software Description: We used GSM technology for transaction of message for a security purpose. Environment/OS: Windows XP Technologies used frontend: visual basic 6.0 Backend: oracle 9i BE: Title: Single Sign On Description: We have created ""single sign on"" mechanism for network security. Environment/OS: Windows 7 Technologies Used Frontend: java Backend: Oracle 10g ME: Title: Text Based Graphical Password To Overcome Shoulder Surfing Attacks Description: I have created a most secure password system using Random Printing Algo. Environment/OS: Windows 10 Technologies used: Frontend: Java Backend: MySQL Company: Title: Agriculture Management System Description: Created Web application for Agriculture system and Farming. Environment/OS: Windows 10 Technologies used: Frontend: Hibernate Backend: MySQL Education Details 
+June 2015 to February 2018 ME(computers) computer Pune, Maharashtra Savitribai Phule Pune University
+June 2007 S.S.C.  Solapur, Maharashtra Maharashtra Secondary Board
+Java Developer 
+
+Java Developer
+Skill Details 
+JAVA- Exprience - 6 months
+DATABASES- Exprience - 6 months
+Hibernate- Exprience - Less than 1 year months
+Jsp- Exprience - Less than 1 year months
+Servlet- Exprience - Less than 1 year monthsCompany Details 
+company - Maxgen Technologies Pvt.Ltd.
+description - 1. Working as a java developer over Hibernate technology. Developing web application using JSP servlet and hibernate.
+company - Prakshal IT academy
+description - I was working as a trainer. I have taught A+, N+ CCNA(routing and switching)."
+Java Developer,"Computer Skills: Languages And Script: JSP, Servlet, HTML, CSS, Java Script, Jquery, Ajax, Spring, Hibernate Operating System: Microsoft WindowsÂ® 2003/XP/Vista/7/8 Databases: My SQL Concepts: OOPS, Core java, Advance java Development Tool: Eclipse, Net beans IDE Web Server: Apache Tomcat 7.0Education Details 
+January 2007 H.S.C  Amravati, Maharashtra VidyaBharati college
+January 2005 S.S.C  Amravati, Maharashtra Holy Cross English School
+Java Developer 
+
+Java Developer - Kunal IT Services Pvt Ltd
+Skill Details 
+ECLIPSE- Exprience - Less than 1 year months
+JAVA- Exprience - 14 months
+HIBERNATE- Exprience - Less than 1 year months
+SPRING- Exprience - Less than 1 year months
+jQuery- Exprience - Less than 1 year monthsCompany Details 
+company - Kunal IT Services Pvt Ltd
+description - Currently Working As Java Developer In Winsol Solution Pvt Ltd From 1 July 2017 To Till Date.
+
+Experience Of  2 Yrs As A Java Developer In Kunal IT Services Pvt Ltd."
+Java Developer,"Education Details 
+January 2016 B.E Information Technology Pune, Maharashtra Sawitribai Phule Pune University
+Java Developer 
+
+Java Developer - Vertical Software
+Skill Details 
+Company Details 
+company - Vertical Software
+description - Expertise in design and development of web applications using J2EE, Servlets
+JSP, JavaScript, HTML, CSS, JQUERY, AJAX, JSON.
+
+Experienced in developing applications using MVC architecture.
+
+Good understanding of Software Development Life Cycle Phases such as Requirement
+gathering, analysis, design, development and unit testing.
+
+Languages & open Source Java, J2EE, Spring, Hibernate
+Frame Work
+
+Scripting Languages & Server Java JSP, Servlets, DB Connectivity's
+Side Program JDBC, JavaScript, jQuery, Ajax, JSON
+
+Application Server TomCat
+Database MongoDB, MySql
+IDEs Eclipse
+
+1. Project Title: Expense Ledger
+Role: Java Developer
+Tools and Technologies: Java, Jsp, Servlet, MySql, JavaScript, Json, Jquery, Ajax.
+
+2. Project Title: Trimurti Developer (Realestate)
+Role: Java Developer
+Tools and Technologies: Java, Jsp, Servlet, MySql, JavaScript, Json, Jquery, Ajax.
+
+3. Project Title: Vimay Enterprise
+Role: Java Developer
+Tools and Technologies: Java, Jsp, Spring, Hibernate, Maven, Jquery, Ajax.
+company - Higher Secondary School
+description - Pune, 58.8%"
+Java Developer,"TECHNICAL SKILLS Programming Languages: Java (Servlet, JSP, Spring Boot). Web Technology: HTML5, CSS3, Bootstrap, JavaScript, JQuery, Ajax, AngularJs. Database: MySQL. IDE and Tool: Eclipse, spring tool Suit, Net beans, Sublime Text, Atom. Operating System: Windows XP, 7, 8, 10. ACHIEVEMENT â¢ Java Developer Certificate from Unanth Technical Institute. â¢ Java Certificate from solo Learn. â¢ Command line crash Course certificate from Udemy. JOB DETAILS Education Details 
+January 2018 M.C.A  Pune, Maharashtra Pune University
+January 2015 B.C.A  Amravati, Maharashtra Amravati University
+January 2012 H.S.C  Amravati, Maharashtra Amravati University
+January 2010 S.S.C  Amravati, Maharashtra Amravati University
+Java developer 
+
+Full Stack Java Developer
+Skill Details 
+Css- Exprience - Less than 1 year months
+Ajax- Exprience - Less than 1 year months
+Servlet- Exprience - Less than 1 year months
+Html5- Exprience - Less than 1 year months
+Spring- Exprience - Less than 1 year months
+Java- Exprience - Less than 1 year months
+Jquery- Exprience - Less than 1 year months
+Jsp- Exprience - Less than 1 year months
+Javascript- Exprience - Less than 1 year months
+Bootstrap- Exprience - Less than 1 year months
+Spring Boot- Exprience - Less than 1 year monthsCompany Details 
+company - Salcluster technologies
+description - Worked as java developer. Developed 3 projects using java servlet jsp ajax and web technologies.
+company - Salcluster Technologies LLP.
+description - Technology: Core Java, Servlet and JSP, HTML5, CSS3, Bootstrap, Javascript, Jquery
+Ajax and Bootstrap.
+
+PROJECT DETAILS
+#1 Title: GST And Sales Billing Softwares
+â¢ Status: Completed
+â¢ Duration: 1.5 Months.
+â¢ Abstract: This is a Web application made by using Java (Servlet and JSP), JavaScript, Jquery, Ajax, and MySQL on back end. It is a client's website which is used for Billing. It includes GST Billing, Generate and print invoice. It has five master pages and four common pages. Masters include customer master, item master, uom master, setup master, reason master and common pages like sales order, payments, sales return and invoice.
+
+#2 Title: Dinman News website
+â¢ Status: Completed
+â¢ Duration: 1 Months.
+â¢ Abstract: This is a Website project by using Java (Servlet and JSP), JavaScript, Jquery, Ajax, and MySQL on back end. It is a clients website. It is used for displaying online video and text news.
+
+#2 Title: Agri Management Website
+â¢ Status: Completed
+â¢ Duration: 1.5 Months.
+â¢ Abstract: This is a Website project by using Java (Servlet and JSP), JavaScript, Jquery, Ajax, and MySQL on back end. It is used for purchasing and selling vegetables all over india.
+company - OmegaSoft Technologies pvt.ltd
+description - Company Name: OmegaSoft Technologies pvt.ltd. An  ISO certified Company.
+Duration: 5 months.
+Technology: Java Spring Hibernate, AngularJs, Ajax, KendoUI and BootStrap.
+Architecture: MVC Architecture and Service based Programming.
+Project Module: Login Registration and Role Assignment, Payments.
+
+INTERNSHIP PROJECT DETAILS
+#1 Title: Employment Times
+â¢ Status: Completed
+â¢ Duration: 4 Months.
+â¢ Abstract: This is a Website project using Java, Spring, Hibernate. Angular Js, Ajax and MySQL on back end. It is a client's website which is used for posting of newspapers all over India. It has 12 Modules. In which it has Admin Panel, E-paper Posting, Subscriptions, and many more. It is a very light weight website built by using MVC Architecture and Service based Architecture. We can also post advertisements on website and share the news on Facebook or any other social media directly. It has Payment module and users are able to make payments online through debit or credit card or E-Wallet."
+Java Developer,"SKILLS: - 1) Team leading 2) Self-motivated 3) Hard working â Strengths: Ready to learn new Programming Languages, Punctual, Discipline, Respectfulness. DECLARATION:- I hereby inform you that all the statement made above are true with the best of my knowledge and belief. Education Details 
+August 2014 to July 2017 MCA Computer Sciene Amravati, Maharashtra SGBAU, Amaravti
+Java Web Developer 
+
+
+Skill Details 
+Core Java,JSP,Servlet,Spring,Hibernate,Struts,Javascript- Exprience - 6 monthsCompany Details 
+company - Salcluster Technologies
+description - 1.  I am Java web developer
+2. Jsp , servlet, Sprinng MVC Technologies"
+Java Developer,"Skills â¢ Language: Java â¢ Operating System: Windows, Linux (CentOS 6.6) â¢ Databases: Oracle, My SQL and Derby (Embedded DB) â¢ IDE: Eclipse (Oxygen) â¢ Tools: SonarQube, Putty. Responsibilitis: â¢ Participated in requirements gathering and design development meetings. â¢ Reviewed code and debugged errors to improve performance. â¢ Coordinated with systems partners to finalize designs and confirm requirements. â¢ Consistently met deadlines and requirements for all production work orders. â¢ Collaborated with other developers to identify and alleviate the number of bugs in the software and provided maintenance and development of bug fixes and patch sets for existing applications. Education Details 
+ Bachelor of Engineering  (Computer)   Savitribai Phule Pune University
+Java Developer 
+
+Java Developer - Aurus Tech Pvt. Ltd
+Skill Details 
+JAVA- Exprience - 32 months
+LINUX- Exprience - 6 months
+Adavance Java- Exprience - Less than 1 year months
+Derby- Exprience - Less than 1 year months
+Oracle- Exprience - Less than 1 year monthsCompany Details 
+company - Aurus Tech Pvt. Ltd
+description - Having 2 years of experience in working with a Payment Gateway Solutions provider with Core Java. Hardworking Java Developer enthusiastic about working with multicultural teams.
+company - Aurus Tech Pvt Ltd.
+description - â¢ Participated in requirements gathering and design development meetings.
+â¢ Reviewed code and debugged errors to improve performance.
+â¢ Coordinated with systems partners to finalize designs and confirm requirements.
+â¢ Consistently met deadlines and requirements for all production work orders.
+â¢ Â Collaborated with other developers to identify and alleviate the number of bugs in the software and provided continued maintenance and development of bug fixes and patch sets for existing applications."
+Database,"TECHNICAL EXPERTISE â¢ DB Languages: SQL â¢ Database Tools: SQL Server 2014/ 2017 Postgresql 9.5, 9.6, Oracle 11gR2 â¢ Operating Systems: Redhat Linux, Oracle Linux, Windows Server 2012/ 2016 OTHER TECHNICAL SKILLS ORACLE 11G R2 â¢ Proficient in Oracle Database Software Installation, Creation of Database using GUI/Silent DBCA, Architecture, File management, Space Management, User Management, Creating Roles and assigning Privileges/Roles in 11gR2 and troubleshooting them. â¢ Hands on experience Control files/Redolog/Archive/Undo Management â¢ Configuring Listener.ora/Tnsnames.ora file using Netmgr/netca â¢ Generating AWR reports, ADDM, ASH reports to diagnose the problems â¢ Database Backup, Cloning/Duplicate using hot & cold backups using RMAN. â¢ Knowledge in Flashback Technologies & Expdp/Impdp â¢ Implemented Oracle11gR2 RAC on Oracle Linux Platform and knowledge of services for troubleshooting RAC (CRSCTL, SRVCTL) â¢ Knowledge on installation and configuration of RAC. Add/Remove Nodes on RAC â¢ Configuration of physical standby database (Data guard) â¢ Successfully upgraded from 11.2.0.1 to 11.2.0.4 & PSU patching using O patch. STRENGTHS â¢ Good Communication skills. â¢ Self-confident and can adapt myself to all work environments. â¢ Enjoy responsibilities as lead and team player. â¢ Patient listener & quick learner. â¢ Capable of explaining issues & solving them.Education Details 
+ B.E Computer Engineering Mumbai, Maharashtra Mumbai University
+ Higher Secondary Certificate   Dr. DY Patil Jr College
+Database Administrator 
+
+Database Administrator - DBA in Marketplace Technologies Ltd
+Skill Details 
+DATABASE- Exprience - 61 months
+BACKUPS- Exprience - 48 months
+LINUX- Exprience - 48 months
+MS SQL SERVER- Exprience - 48 months
+SQL- Exprience - 48 monthsCompany Details 
+company - DBA in Marketplace Technologies Ltd
+description - Project Title: EBoss, Datafeed, MFDB, RTRMS, IndiaINX
+company - Standard & Enterprise
+description - Redhat Linux 7.4, Postgresql 9.5, 9.6
+Duration: Feb 2017 - till date
+Description: Bombay Stock Exchange BSE  is Asia's first & the Fastest Stock Exchange in world with the speed of 6 micro seconds and one of India's leading exchange groups provides an efficient and transparent market for trading in equity, currencies, debt instruments, derivatives, mutual funds. BSE SME is India's largest SME platform which has listed over 250 companies and continues to grow at a steady pace.
+
+JOB ROLES & RESPONSIBILITIES
+POSTGRESQL - â¢ Worked on Redhat Linux OS Cluster with Postgresql for High Availability (HA) using Pacemaker.
+â¢ Coordinated with Developers/Linux teams for database knowledge and support.
+â¢ Participated in implementation of new releases into production.
+â¢ Installed /Configured Postgresql from source or packages on Redhat Linux servers.
+â¢ Performed Postgresql Server Management tasks i.e. Backup & Restore, Configuration, Roles, Blockings, Tablespace creation and Troubleshooting.
+â¢ Worked with Storage team for Disaster Recovery DR setup built on SAN using EMC technology â¢ Configured LDAP authentication & GSSAPI Authentication from Windows to Linux for Postgresql.
+â¢ Configured logical replication for Database servers, hot standby Postgresql servers, faster database backup methods, schema and tablespace backups.
+â¢ Configured maximum connections to database on Linux servers.
+â¢ Installed tds_fdw from source for linked servers to connect to heterogeneous databases & other required extensions, backup configuration, PITR using base backups.
+
+MSSQL - â¢ Day-to-day administration of live SQL Servers.
+â¢ Participated in Live Primary Recovery PR & Disaster Recovery DR activities.
+â¢ Participated in PR & DR mocks for new releases into production.
+â¢ Configured Linked Servers, Transactional replication, Maintenance tasks like database backup & restore, recovery, scheduled jobs, maintenance plans.
+â¢ Installed & Configured SQL server 2014, 2017 standalone and SQL Cluster servers.
+â¢ Maintained the security of the database by providing appropriate SQL roles, logins and permissions to the users on demand.
+â¢ Worked with teams on application rollouts, application issues and SQL server migrations.
+â¢ Exposure in handling production system with skills and understand client's requirement.
+â¢ Performed SQL Server service pack upgrades and hot fixes.
+â¢ Handled multiple SQL Instances on Windows SQL Cluster environment built on  EMC SAN.
+â¢ Worked on MSSQL DB clusters with active/active & active passive servers, Always-On Availability Groups (AAG) and HA/DR Setup.
+â¢ Have experience on SAN and RAID levels and building and supporting SQL Cluster servers on SAN Environments.
+company - BSE Bombay Stock Exchange
+description - Environment: Windows server 2008 R2, 2012 R2, 2016 Enterprise & Standard,"
+Database,"Technical Expertise Operating Systems Microsoft Window Server 2003/2008/2008 R2/2012 Database Technologies SQL Server, Sybase ASE Server, Oracle, MongoDB Monitoring and Ticketing Tools HP Service Manager 7.0/9.0, Solar winds DPA, JIRA and MongoDB OPS manager Web Server IIS 7.0 Database Tools SSMS, DBArtisan, Studio 3T, SnapShot Manager for SQL ServerEducation Details 
+ B. Tech Computer Science Gulbarga, Karnataka PDACOE, Gulbarga, Autonomous Institution
+Database Administrator II 
+
+Database Administrator III - BNY Mellon International Operations (India) PVT. LTD
+Skill Details 
+Sql Dba- Exprience - Less than 1 year monthsCompany Details 
+company - BNY Mellon International Operations (India) PVT. LTD
+description - SQL Server :
+ï	Installation, configuration of database servers using slipstream and setup all the maintenance jobs as per the standard policy on standalone as well as cluster environments with latest service packs
+ï	Installation of SSRS, uploading of .rdls and assigning correct data sources to reports. Grant necessary access to users & developers on reporting website. Aware of SSIS and designing packages as well.
+ï	Create and manage logins, users for database applications, assigning permissions as per requests, resolving user login issues.
+ï	Migration of all SQL server 2005/2008 servers to higher versions.
+ï	Setup of database refresh jobs on QA, DEV and UAT environments and fixing orphaned users.
+ï	Troubleshoot performance related issues. 
+ï	Part of multiple projects to work with developers and provide all required support for testing in QA, UAT & DEV environment. 
+ï	Lead the DR tests for database team.
+ï	Participate in database purge and archive activities.
+ï	Writing codes for automating database administration tasks.
+ï	Worked on automating DR tasks to start the agent jobs on multiple servers, restore databases for log shipped databases without manual intervention for online databases post DR activities.
+ï	Provide support to vendor databases, follow up with the vendor calls and timely escalate to next level when there is no update in predefined timeline.
+ï	Installation and configuration of smsql on windows server. Schedule jobs for creation and deletion of clones on sql server. Maintain backups using smsql.
+
+MongoDB Server:
+ï	Installation and configuration of MongoDB server.
+ï	Creation of databases and collection.
+ï	Creation new user and grant access using Ops manager.
+ï	Monitor database servers using Ops manager.
+Oracle & Sybase Server
+ï	Managing and maintaining multiple instances of Databases on Linux and windows servers.
+ï	Monitoring daily jobs includes backups, refresh and maintenance jobs.
+company - Hewlett-Packard India Sales PVT. LTD. On the payroll of Softenger India PVT. LTD
+description - ï	Installation of SQL Server on standalone as well as windows cluster environments with latest service packs
+ï	SQL server installation using slipstream.
+ï	Installation of reporting services
+ï	Creating logins and users, assigning permissions as per requests.
+ï	Security audit for all logins includes maintenance of unused and orphan user logins
+ï	Create & Maintain daily and weekly jobs/maintenance plans includes backup, index rebuild/reorganize , update statistics and database consistency check
+ï	Create linked servers and ensure connectivity between servers
+ï	Monitor disk space proactively & Space management using data and log file shrinking
+ï	Monitor blocking, deadlocks, open transactions and slow running queries during performance issues and highlight costly queries to developers.
+ï	Configure alerts for deadlock and blocking to maintain performance
+ï	Implementing high availability technologies like log shipping, AlwaysON, mirroring and its troubleshooting, also have knowledge on replication
+ï	Successfully completed migration of Databases from one server to another
+ï	Performing DR drills (Online/Offline) on quarterly basis
+ï	Power shell scripting to monitor, restart SQL service and get Email alert for the service status.
+ï	Maintain TNS entries for oracle client as per client requests.
+ï	Interacting with customers for requirements
+ï	Contacting customer to update the status of handling issues and service requests at every stage of resolution
+ï	Managing proper escalation and notification matrix for all support levels"
+Database,"TECHNICAL SKILLS Operating Systems MS Windows Server 2012/2008/XP Software and Tools MS LiteSpeed, Idera SQL Safe, SSMS, Upgrade Advisor, SQL Server Profiler, SCOM, Diagnostic Manager, Remedy, Jira, Infopacc, Tivoli TDP backup tool, SQL Pack DatabasesMS SQL Server 2016/2014/2012/ 2008 R2/ 2008, Oracle 10g, Netezza Microsoft azure Education Details 
+ Masters of Science Computer Science Pune, Maharashtra Indira College, Pune University
+Lead database administrator 
+
+Microsoft Certified Professional with 11 years of experience in database administration on MS SQL Server 2016/2014/2012/2008 R2/ 2008
+Skill Details 
+MS SQL SERVER- Exprience - 110 months
+Microsoft azure- Exprience - Less than 1 year months
+Always on availabiity group- Exprience - Less than 1 year months
+Database mirroring- Exprience - Less than 1 year months
+Performance tuning- Exprience - Less than 1 year months
+Log shipping- Exprience - Less than 1 year months
+Installation , upgrade, migration and patching- Exprience - Less than 1 year monthsCompany Details 
+company - Ensono
+description - Employment transfer as a part of project acquisition to Ensono from Wipro.
+SQL Server Database Administration
+company - Wipro Technologies
+description - Microsoft Certified Professional with 11 years of experience in database administration on MS SQL Server 2016/2014/2012/2008 R2/ 2008.
+Experience with MS SQL Server 2016/2014/2012/2008 R2/ 2008 installation, upgrade, and administration
+Microsoft Azure certified.
+Have understanding of Azure VM, Azure Storage, Azure network, Azure AD and Azure SQL database.Â 
+Incident management, change management and Problem management for SQL Server Database team.
+Participating in meetings, conference calls with client, Service Delivery Manager and Application team for System improvements.
+Participated in quarterly DR activity.
+Involved in creation of SIP - Service Improvement Plans
+Involved in handling of high severity issues and provided RCA for the same.
+Worked on Always on availability groups, database mirroring, replication, clustering and log shipping.
+Have basic understanding of Oracle and Netezza.
+Provided on- call support during out of office hours and weekends.
+Resource & shift management of 5 SQL DBAs from offshore in multi-client environment for Data center services.
+Provided KT to team members, monitor and guide trainees.
+company - Wipro Technologies
+description - Responsibilities: â¢ MS SQL Server 2016/2014/2012/ 2008 R2/ 2008 installation, configuration, and administration.
+â¢ Worked on Always on availability groups, log shipping, database mirroring and clustering.
+â¢ Participated in  PCI scan report to perform installation of security hot fixes, service packs for SQL servers to remove vulnerability.
+â¢ Participated in Holmes BOTS automation implementation of SQL Pack tool.
+â¢ Worked on service requests, incidents and critical issues.
+â¢ Involved in conference calls to provide DBA support for critical issues.
+â¢ Performance tuning.
+Environment: SQL Server 2016/2014/2012/2008R2/2008, Windows Server 2012/2008R2/2008
+company - Mphasis
+description - 
+company - Mphasis
+description - Responsibilities: â¢ MS SQL Server 2012/ 2008 R2/ 2008  installation, configuration, and administration.
+â¢ Worked on Always on availability groups, log shipping, database mirroring and clustering.
+â¢ Performed SQL server patching activity â¢ Worked on daily reports like cluster failover, backup, AG/LS/Mirror report and server disk space report.
+â¢ Worked on service requests, incidents and critical issues.
+â¢ Participated in quarterly DR activity.
+â¢ Involved in conference calls to provide DBA support for critical issues.
+â¢ Provided support to windows team during patching for AG-mirror-cluster failover/failback and database health check.
+â¢ Performed all the health checks for market open servers and provided update in market open call â¢ Deeply involved in   resolution of the issue and finding the root cause analysis of the issue â¢ Performance tuning.
+Environment: SQL Server 2012/2008R2/2008, Windows Server 2008R2/2008
+company - Synechron Technologies Pvt. Ltd
+description - Responsibilities: â¢ SQL server, Oracle and Netezza databases support tasks.
+â¢ MS SQL Server 2008 R2/ 2008 installation, upgrade, and administration.
+â¢ Done capacity planning for database growth for all SQL servers.
+â¢ Troubleshooting alerts.
+â¢ Worked on log shipping and mirroring.
+Environment: SQL Server 2008R2/2008, Windows Server 2008R2/2008, Oracle 10g/RAC
+company - Synechron Technologies Pvt. Ltd
+description - 
+company - Synechron Technologies Pvt. Ltd
+description - Responsibilities: â¢ Pursued in-depth training on Oracle 11g Architecture and SQL Server.
+Environment: SQL Server 2008R2/2008, Windows Server 2008R2/2008, Oracle 10g
+company - Synechron Technologies Pvt. Ltd
+description - Responsibilities: â¢ Carried out version changes for schemas from PE8 version to EE11 version as per the process given
+Environment: Oracle 11g
+company - Mastek Ltd
+description - Responsibilities: â¢ SQL Server 2008 R2/ 2008 installation, upgrade, and administration â¢ database backup/restore.
+â¢ Performed MS SQL Server audits â¢ Worked with database mirroring, replication, log shipping and clustering.
+â¢ Supported UAT and PROD environments â¢ Performed deployment document review.
+â¢ Carried out deployments for different applications
+Environment: SQL Server 2008R2/2008, Windows Server 2008R2/2008
+company - Mastek Ltd
+description - 
+company - PP Software and Systems Ltd
+description - 
+company - PP Software and Systems Ltd
+description - Description: The system provides Master Data Management and Procurement modules for dairy industry.
+Responsibilities: â¢ Designed, coded, and tested â¢ Customized ERP system as per the requirement
+Environment: Core Java, PostgreSQL"
+Database,"SKILLSET Oracle DBA, MySQL, MARIADB, PostgreSQL Database Administration ITSKILLS SQL Oracle 10g, 11g, MYSQL, MariaDB, postgreSQL Windows, Linux Putty Education Details 
+January 2018 MCS  Pune, Maharashtra Pune University
+Database administrator 
+
+Database administrator  - Infiniteworx Omnichannel Pvt. Ltd
+Skill Details 
+DATABASE- Exprience - 17 months
+MYSQL- Exprience - 17 months
+ORACLE- Exprience - 17 months
+SQL- Exprience - 17 months
+DATABASE ADMINISTRATION- Exprience - 6 monthsCompany Details 
+company - Infiniteworx Omnichannel Pvt. Ltd
+description - Pune Sept 2017 to Present
+
+RESPONSIBILITIES:
+â¢ Creating tablespaces and planning the location of data, monitoring the tablespaces growth periodically.
+â¢ All replication setup
+â¢ Moved database Schema changes to stage.
+â¢ Dba support query resolution.
+â¢ Creating user and giving specific privileges
+â¢ Database management.
+â¢ Database recovery, moving data files to different locations.
+â¢ Planning the backup policies and Backup/ Recovery of databases based on the criticality.
+â¢ IMPORT/EXPORT.
+â¢ Degine schemas
+
+Key Result Areas:
+
+â¢ Providing 24 /7 support to resolve database performance issues, Job failures, Sessions & diagnose root causes
+â¢ Installation, configuring and updating Oracle server software and related Oracle products. Installation, configuraing and updating Mysql, Sql server, MariaDB, MongoDB
+â¢ Supported multiple databases and administered Oracle Databases of Large DB Sizes for production, development & test setups.
+
+â¢ Maintaining table spaces & data files, Control files, Online Redo log files
+
+â¢ Creating Users, granting Roles & Privileges to users and managing tablespaces for different users by granting quota on Default & Temporary tablespaces.
+
+â¢ Taking Oracle RMAN Backups (Scheduling for day wise backup)
+
+â¢ Implementing the incremental, cumulative and full RMAN backup for each database to have space management and effective recovery.
+â¢ Logical Backup Using Export & Import/datapump Export of important tables at regular intervals.
+
+â¢ Regular checking of trace, alert log file, all ORA errors
+
+â¢ Working on incidents like User creation/deletion incidents, backup failed incidents.
+â¢ Checking Listener Status, connectivity Troubleshooting and fixing database listener issues.
+â¢ Look for any new alert / error log entries / errors, error details in Trace files generated. Executing DDL & DML scripts as per customer requirements
+
+â¢ Mentoring, coaching and appraising team members with active involvement in the recruitment process
+
+â¢ Contributing in Project Documentation and generating daily reports
+
+â¢ Ensuring compliance to quality norms and taking steps for any non-conformance Spearheading complete project activities ensuring timely completion of project
+â¢ Implementing security policies on different database systems with granting and revoking privileges to the users
+
+â¢ Following change management processes and participated in related meetings
+
+â¢ Verifying all Instances/DB are running, Tablespaces are online, Monitor Backround processes and status.
+company - InnovativeTechnologies
+description - Clients: BANKING DOMAIN"
+Database,"Education Details 
+January 2016 BSc.  Mumbai, Maharashtra Mumbai University
+January 2013 H.S.C.   Maharashtra Board
+January 2011 S.S.C.   Maharashtra Board
+MySQL Database Administrator 
+
+2+ Years of experience in MySQL Database Administrator ( MySQL DBA)
+Skill Details 
+MySQL DBA , Centos , Backup , Restore , Replication , Query Optimazation- Exprience - 24 monthsCompany Details 
+company - Trimax IT Infrastructure & Services Ltd
+description - Â·Â Â Â Â Â Â Â MYSQL Installation, maintenance and Upgrades (Version 5.5 , 5.6)
+Â·Â Â Â Â Â Â Â MySQL database administration on a large scale MySQL installation
+Â·Â Â Â Â Â Â Â Experience with MySQL on both Linux and Windows
+Â·Â Â Â Â Â Â Â MySQL processes, security management and queries optimization.
+Â·Â Â Â Â Â Â Â Performed query analysis for slow and problematic queries.
+Â·Â Â Â Â Â Â Â Performed Structural changes to Database like creating tables, adding columns according to business requirement
+Â·Â Â Â Â Â Â Â Creating and MaintainingÂ Database Maintenance Plans.
+
+
+
+Â·Â Â Â Â Â Â Â Writing scripts to Create Jobs for Backup & Restore Plans.
+Â·Â Â Â Â Â Â Â Working on MYISAM to INNODB engine.
+Â·Â Â Â Â Â Â Â Working on Server shifting , tuning parameter , database purging
+Â·Â Â Â Â Â Â Â Working on Mysql master slave Replication
+Â·Â Â Â Â Â Â Â Handling Release management and user acceptance.
+Â·Â Â Â Â Â Â Â Restore using xtrabackup.
+Â·Â Â Â Â Â Â Â Responsibilities include monitoring daily, weekly and monthly system maintenance tasks such as database backup, replication verification, database integrity verification and indexing updates
+Â·Â Â Â Â Â Â Â Work in 24/7 production database support.
+company - Trimax IT Infrastructure & Services Ltd
+description - Â·Â Â Â Â Â Â Â MYSQL Installation, maintenance and Upgrades (Version 5.5 , 5.6)
+Â·Â Â Â Â Â Â Â MySQL database administration on a large scale MySQL installation
+Â·Â Â Â Â Â Â Â Experience with MySQL on both Linux and Windows
+Â·Â Â Â Â Â Â Â MySQL processes, security management and queries optimization.
+Â·Â Â Â Â Â Â Â Performed query analysis for slow and problematic queries.
+Â·Â Â Â Â Â Â Â Performed Structural changes to Database like creating tables, adding columns according to business requirement
+Â·Â Â Â Â Â Â Â Creating and MaintainingÂ Database Maintenance Plans.
+
+
+
+Â·Â Â Â Â Â Â Â Writing scripts to Create Jobs for Backup & Restore Plans.
+Â·Â Â Â Â Â Â Â Working on MYISAM to INNODB engine.
+Â·Â Â Â Â Â Â Â Working on Server shifting , tuning parameter , database purging
+Â·Â Â Â Â Â Â Â Working on Mysql master slave Replication
+Â·Â Â Â Â Â Â Â Handling Release management and user acceptance.
+Â·Â Â Â Â Â Â Â Restore using xtrabackup.
+Â·Â Â Â Â Â Â Â Responsibilities include monitoring daily, weekly and monthly system maintenance tasks such as database backup, replication verification, database integrity verification and indexing updates
+Â·Â Â Â Â Â Â Â Work in 24/7 production database support."
+Database,"TECHNICAL SKILL: Operating System LINUX, Windows Server 2012 R2, Windows 98, Windows 2000/ XP Tools & Utility Packages SQL* Loader, SQL*PLUS, OEM, Datapump, expdp/impdp, PLSQL Developer, Jenkins Database Oracle 10g, Oracle 11g, Oracle 12c Scripting UNIX Shell Scripting Language SQL Education Details 
+January 2011 M.B.A.  Amravati, Maharashtra Amravati University
+January 2007 B.C.A.  Nagpur, Maharashtra Nagpur University
+Oracle Database Administrator 
+
+ORACLE DATABASE ADMINISTRATOR ON LINUX/MICROSOFT WITH 4 YEARS EXPERIENCE.
+Skill Details 
+ORACLE- Exprience - 48 months
+LINUX- Exprience - 6 months
+ORACLE DBA- Exprience - Less than 1 year months
+RAC- Exprience - Less than 1 year months
+GOLDEN GATE- Exprience - Less than 1 year months
+ASM- Exprience - Less than 1 year months
+DATAGUARD- Exprience - Less than 1 year monthsCompany Details 
+company - TIETO INDIA PVT. LTD
+description - Pune From February 2015 till present
+
+Project Profile:
+Oil and Gas unit of Tieto India Pvt. Ltd. is working for Environmental Components (EC) application. Tieto is the authorized service provider in EC. Energy Components is a complete end-to-end hydrocarbon accounting solution following the hydrocarbons from production to transport, sales and revenue recognition. Globally market-leading hydrocarbon accounting software with functionality coverage exceeding other available solutions. Modern, flexible and scalable technology platform. Selected as the global standard and best practice by oil & gas super majors.
+Responsibilities: â¢ Oracle Database Administration 11g R2, 12c and 18c â¢ Supporting databases in 24x7 environments and coordinate with Application, OS, Storage and Development Teams. Test and Production environments â¢ Regularly monitoring the trace files and Alert log files for database related issues.
+â¢ Experience in monitoring the CPU usage, IO and memory utilization at OS level.
+â¢ Checking the Alert log file to analyze the ORA errors if any to raise SR with Oracle.
+â¢ Monitoring the log files, backups, database space usage and the use of system resources.
+â¢ Configuring Backup (RMAN) for database and restoring database.
+â¢ Installation, configuring and updating Oracle server software and related Oracle products of 11g and 12C.
+â¢ Oracle Server installation, client installation and configuration, PLSQL developer installation.
+â¢ Creating database using DBCA and manually.
+â¢ Creating of Oracle user and granting proper privileges to user as per request.
+â¢ Creating AWR, ASH and ADDM reports for database performance analysis.
+â¢ Handling space management and performance issues in Oracle databases.
+â¢ Creating remote database link.
+â¢ Renaming and resizing of data files in Oracle database if needed.
+â¢ Tablespace shrinking with regular time interval to reclaim server space.
+â¢ Expertise in Export and Import using data pump in Oracle database.
+â¢ Expertise in Configuration of Listener and Tnsnames through NETMGR and NETCA and statically also.
+â¢ Managing Oracle Listener and Oracle Network Files.
+â¢ Creating user Profiles, granting specific privileges and roles to the users in Oracle database.
+â¢ Maintaining tablespaces & data files, Control files, Online Redo log files in Oracle database.
+â¢ Worked on AWS cloud services like EC2, S3, RDS, ELB, EBS, VPC, Route53, Auto, Cloud watch, Cloud Front, IAM for installing configuring and troubleshooting on various Amazon images for server migration from physical into cloud."
+Database,"Technical Skills Databases: Oracle RDBMS- 10g, 11g & 12c Technology/utilities: Data Pump, RMAN, Data guard, ASM, RAC, Golden Gate Tools: OCC, PUTTY, SQLPLUS, SQL Developer, Netbackup, SCOM, SCCM, VMWare Vsphere Operating Systems: RHEL 6.0, RHEL 6.5, UNIX and Microsoft WindowsEducation Details 
+
+Database Administrator 
+
+Database Administrator - BNY Mellon
+Skill Details 
+DATABASES- Exprience - 24 months
+ORACLE- Exprience - 24 months
+RMAN- Exprience - 24 months
+NETBACKUP- Exprience - 24 months
+SCOM- Exprience - 24 monthsCompany Details 
+company - BNY Mellon
+description - Databases: 600+
+Team Size: 8
+Duration: Jan 2017 - Till Date
+Clients: Over 130+ investment banking organizations who are hosted with Eagle
+
+Responsibilities: Database Management (Support and managing critical production, Pre-production, test and reporting databases in different platforms), Capacity Management Upgrades.
+â¢ Handling day to day database activities monitoring and incident management.
+â¢ Building new databases as per the requirement and prepare them for go live with the help of multiple teams.
+â¢ Working on scheduled activity of database patching (CPU, PSU) â¢ Installing latest path on production, Dev and Test databases as per the suggestion from Oracle support.
+â¢ Database Upgrade from 11g and to 12c.
+â¢ Adding disks to ASM disk groups.
+â¢ Building DR database using Active Data guard, Make it sync with prod and resolving issues if persists â¢ Data Guard Management- Checking lagging status, removing lagging of archives, checking processes like RFS/MRP, Archives Management â¢ Working on tablespace related issues â¢ Managing user access and profiles â¢ Importing and exporting using datapump â¢ Maintaining inventory of all databases in the single centralize database â¢ Refreshing test environment from production database.
+â¢ Working with Oracle Support to resolve oracle errors.
+â¢ Schedule daily and weekly databases backup using RMAN, Troubleshooting in RMAN issues.
+â¢ Database cloning using RMAN.
+â¢ Take part in cutover to upgrade application to higher version.
+â¢ Strictly following ITIL process in incident management and change management.
+â¢ Providing weekly report of issues in team meeting also participating and suggesting service improvement plans.
+â¢ Database Migrations from one server to another or to different platforms â¢ RCA and impact analysis reporting during any production outage.
+
+Previous Organization: Brose India
+Project I: Central IT Management
+company - 
+description - Responsibilities: Managing our internal databases and servers of Brose global.
+â¢ Providing 24x7 on-call support in the rotational shifts.
+â¢ Performing day-to-day database activity â¢ Monitoring and responding DBA group Mails for all alerts, issues and ad-hoc business user requests, etc.
+â¢ Database creation, patching â¢ Backup of Database in frequent cycles using Data pump/RMAN.
+â¢ Database refreshes using RMAN, Datapump.
+â¢ Recovery using copy of data / RMAN â¢ Monitoring logs and trace for resolving issues.
+â¢ Creating new VM servers and prepare it for go live, Also decommissioning as per requirements.
+â¢ Weekly patching of windows servers using SCCM and taking actions for patching if needed â¢ Monitoring and troubleshooting of daily and weekly OS backup using Symantec Netbackup â¢ Managing user accounts of OS users and database users â¢ Monitoring OS level alerts using SCOM
+
+Project II: Data Center Migration (Onsite Project)
+Responsibilities: Data center migration was one of activity for migration of our datacenter from one location to another. Where our all servers and databases were moved successfully.
+â¢ Installation of Oracle 11g on Linux platforms â¢ Worked on service requests (Incidents / Change / Request) â¢ Creation of users, managing user privileges â¢ Configured RMAN backup for databases â¢ Patching of databases â¢ Configuring physical standby database using Dataguard â¢ Cloning of servers and migrate to another cluster
+
+ACADEMIA / PERSONAL DETAILS â¢ Bachelor of Engineering (B.E.) in Computer Science and Engineering From SGBAU Amravati University, Amravati in 2014 with CGPA of 7.21
+
+Current Address:-       Mr. Yogesh Tikhat, C/O: Raj Ahmad, Flat# G2-702, Dreams Aakruti, Kalepadal, Hadapsar, Pune - 411028
+Highest Qualification   BE (cse)
+
+PAN: -                  AOFPT5052C"
+Database,"Software Skills: * RDBMS: MS SQL SERVER 2000/2005/2008 & 2012, 2014 * Operating Systems: WINDOWS XP/7, WINDOWS SERVER 2008, 12 * Fundamentals: MS Office 03/07 * Tools: SSMS, Performance Monitor, Sql profiler, SQL lite speed. Company name: Barclays Technology Centre India. Team Size: 24 Role: Database Administrator Support Description: Barclays Technology is a UK based retail & invest bank and 300 years of old bank.. It has operations in over 40 countries and employs approximately 120, 000 people. Barclays is organised into four core businesses: Personal & Corporate (Personal Banking, Corporate Banking, Wealth & Investment Management), Barclaycard, Investment Banking. Responsibilities: â Attending various calls from all over the world on various database issues. â Working on Web Gui alerts and resolving incident tickets within the time lines. â Troubleshoooting log shipping issues and fixing the related alerts. â Identifying and Resolving Blocking and locking related issues. â Configuration and monitoring Replication, Log shipping and mirroring setup. â Working on replication issues and Always ON issue. â Granting and revoking permissions on various account provisioning tasks. â Working on call support during the weekend and performing DR test's. and working on weekly maintenance jobs and weekend change requests. Education Details 
+ B.Sc. Maths  Kakatiya University Board secured
+SQL server database administrator 
+
+Database administrator
+Skill Details 
+DATABASE- Exprience - 120 months
+DATABASE ADMINISTRATOR- Exprience - 72 months
+MAINTENANCE- Exprience - 48 months
+MS SQL SERVER- Exprience - 48 months
+REPLICATION- Exprience - 48 monthsCompany Details 
+company - Barclays global services centre
+description - SQL server databases implementation and maintenances
+
+Log shipping, replication, High availability, clustering, performance tuning, database mirroring, Installation, configuration, upgradation, migration
+company - Wipro Infotech Pvt Ltd
+description - SQL server database administrator
+company - CITI Bank
+description - Worked as Database Support at Accord Fintech, Sanpada from Sep 2008 to 2013 Feb.
+company - 
+description - 2012.
+â¢     Sound knowledge in Database Backup, Restore, Attach, and Detach and Disaster Recovery procedures.
+â¢     Developed backup and recovery strategies for production environment.
+â¢     Ensuring data consistency in the database through DBCC and DMV commands.
+â¢     Experience in query tuning and stored procedures and troubleshooting performance issues.
+â¢     Having hands on experience in DR process including log shipping and database mirroring.
+â¢     Experience in scheduling   monitoring of Jobs.
+â¢     Experience in configure and troubleshooting in Always ON.
+â¢     Creating and Maintaining of Maintenance Plan.
+â¢     Expertise in planning and implementing MS SQL Server Security and Database permissions.
+â¢     Clear understanding of Implementation of Log Shipping, Replication and mirroring of databases between the servers.
+â¢     Performance Tuning (Performance Monitor, SQL Profiler Query Analyzer) â¢     Security for server & Databases Implementing security by creating roles/users,
+Added users in roles, assigning rights to roles.
+â¢     Create and maintaining the linked servers between sql Instances.
+â¢     Create and maintaining and Database mail.
+â¢     Monitor and troubleshoot database issues.
+â¢     Creating DTS packages for executing the required tasks.
+â¢     Experts in create indexes, Maintaining indexes and rebuilds and reorganizes.
+â¢     Daily Maintenance of SQL Servers included reviewing
+SQL error logs, Event Viewer."
+Database,"Areas of Expertise â¢ Oracle Databases 12c, 11g, 10g â¢ Weblogic 12c, 11g â¢ Grid Infrastructure â¢ RMAN â¢ ASM â¢ Middleware: OIM, OAM, SOA â¢ Shell Scripts â¢ DataGuard â¢ Web servers - OHS, Apache â¢ Architecture Designs â¢ Proof of Concepts â¢ DevOpsEducation Details 
+January 2007 Bachelor of Engineering Information Technology Sangli, Maharashtra Walchand College
+January 2004 Diploma Computer Engineering Jalgaon, Maharashtra Govt. Polytechnic
+Lead Database Administrator 
+
+Lead Database Administrator - Tieto Software
+Skill Details 
+DATABASES- Exprience - 108 months
+MIDDLEWARE- Exprience - 96 months
+RMAN- Exprience - 84 months
+SHELL SCRIPTS- Exprience - 48 monthsCompany Details 
+company - Tieto Software
+description - As a part of AO (Application Operations) team, scope in project is quite wide than typical database administration. Range of accomplishments are extended right from Data Tier to Middle Tier & Application Tier:
+- Maximized availability of applications from 99.3% to 99.8%
+- Raised business by presenting Proof of Concepts for 10+ cases
+- Delivered upgrades of various applications time to time to keep it on supported platform
+- Saved SLAs as per contract by means of handling P1, P2 issues effectively
+- Produced Capacity reports comprising all layers (Data, Middleware, Web) of various applications
+- Generated Work Orders as per customer need
+company - Tieto Software
+description - - Designed databases of various applications
+- Planned RMAN backup and recovery, BCP strategies
+- Executed Business Continuity Testing for various applications
+- Introduced Zero Cost high availability solutions - Active-Passive Failover
+- Optimized performance by means of scripting automation
+- Established cloning procedures for all layers of various applications
+- Delivered Infrastructure changes, like FW Openings & LoadBalancer configuration for new applications
+- Eliminated downtime by troubleshoot issues for Middleware products - OIM, OAM, SOA
+- Contributed to build & maintain Integration Layer- SMTP, ftp, Reverse Proxy, OCM
+company - Tieto Software
+description - - Provided database support to environments - PROD, UAT, TEST, DEV
+- Performed Database Refresh/Cloning from production to development and support databases
+- Reduced risk level by means of upgrading & patching databases time to time
+- Protected databases by assigning appropriate roles and privileges as per SOD
+- Generated & maintained Middleware schemas using RCU
+- Exceeded scope of work by supporting & maintaining WebLogic platform - installation, patching, troubleshooting issues
+- Expanded duty scope to web servers: Install & maintain- OHS, apache, tomcat
+company - HSBC Software
+description - Being part of project supporting HSBC Bank France, I achieved:
+- Handled incidents & service requests as Day to day database administration tasks
+- Delivered basic implementation services - Database installation, patching, upgrades
+- Performed capacity planning - managing tablespaces, compressions
+- Contributed in maintaining quality of databases - managing instances, indexes, re-organization, performance monitoring & tuning using AWR, ADDM reports
+- Maintained backups & recovery of database - logical backups (exp/imp), datapump (expdp/impdp), cold backups, hot backups, RMAN backup/restore, RMAN Duplication
+- Reduced efforts by automation - Value add initiatives which includes writing shell scripts for automated housekeeping operations, scheduling backups, use crontab/at to schedule tasks
+- Implemented high availability solutions - Dataguard"
+Database,"Education Details 
+May 2011 to May 2014 Bachelor of science Information technology Mumbai, Maharashtra Mumbai university
+Oracle DBA 
+
+Oracle database administrator
+Skill Details 
+Installation of Oracle on RH Linux & Windows. Creating/Managing user profiles and analyzing their privileges and tablespace quotas Backup of database Logical and Physical procedures. Recovery of database in case of database crash, disk/media failure, etc. Standard DBA functions like space management, Rollback segments, Extents. Database Management and Monitoring the database. Willing to learn new things. Being a constructive team member, contributing practically to the success of the team.- Exprience - 48 monthsCompany Details 
+company - Accelya kale solutions ltd
+description - Database Administrator working in 24*7 support environment maintaining Databases running on Oracle 11g, 12c.
+Database Up-gradation from Oracle 11g to Oracle 12c.
+Installation of Database critical patches.
+Taking cold and hot backups on scheduled times and monitoring backups.
+Importing the export dump to another database as per demands.
+Automating most of the daily activities through cronjobs, shell scripts or schedulers.
+Making Plan of Actions for Various Activities.
+Raising SR with Oracle Support for different severity issues.
+Handling the Userâs request and proper client interaction.
+Monitoring & managing database growth, tablespaces, adding ,resizing and renaming the datafiles.
+Restoration of database using RMAN backups for backup consistency checks.
+Migration of Database using export / import and RMAN backups.
+Configuring & managing Physical Standby database.
+Creating database links, Tablespaces, database directories.
+Managing network settings through listener.ora and tnsnames.ora files.
+Restoration of data using old logical backup as per client request.
+Schema replication across databases through data pump tool.
+Taking cold and hot backups on scheduled times and monitoring backups
+Taking EXPDP of database, database objects and a particular schema
+Using SCP ticketing tool in order keeping track of client requests.Â 
+Performing Maintenance Activities such as Index Rebuilding and stats gather.
+Troubleshooting the Basic LevelÂ performance issuesÂ 
+Setting up a new environmentÂ from database perspective within the requested timelines
+Adding/Deleting disks in ASM and monitoring the ASM diskgroups.
+Creating users & privileges with appropriate roles and levels of security.Â 
+Database Administrator working in 24*7 support environment maintaining Databases running on Oracle 11g, 12c.
+Performing database online and offline database re-organization for database enhancement.Â 
+Migrating database from Non-ASM to ASM file system.
+Grid up-gradation from 11g to 12C.
+company - Insolutions Global Ltd
+description - Oracle software installation(graphical/silent),Database upgrade,Patch upgrade.
+Maintaining around 80+ UAT DB servers, 40 production DB and 28 standby/DR DB.
+Managing/creating DR & standby servers, DB sync.
+Backup and recovery (RMAN/ Datapump).
+Performing activities like switchover and failover .
+Allocating system storage and planning future storage requirements for the database system
+Enrolling users and maintaining system security.
+Monitoring Alert log, Snap ID generation, db size, Server space, OEM reports, User validity.
+Controlling and monitoring user access to the database .
+Scheduling shell scripts or dbms_jobs using Crontab or DBMS_SCHEDULER (monitoring script, listener check, backup script, AWR reports) etc.
+Planning for backup and recovery of database.
+Managing the production database for Oracle and SQL Server and resize the space of database/Datafiles/Tablespace/Transactional Logs.
+Managing Temp and Undo tablespaces.
+Creating primary database storage structures (tablespaces) after application developers have designed an application."
+Database,"TECHNICAL SKILLS â¢ SQL â¢ Oracle v10, v11, v12 â¢ R programming, Python, linear regression, machine learning and statistical modelling techniques(obtained certification through Edvancer Eduventures training institute) KEY SKILLS â¢ Multitasking, working to meet client SLA in high pressure scenarios, handling sensitive clients along with improved skills at being a team player. â¢ Excellent communication skills and quick learner. â¢ Leadership qualities, team networking and courage to take up the problems proactively.Education Details 
+June 2012    Sadvidya Pre-University College
+Application Database Administrator-DBMS (Oracle) 
+
+Application Database Administrator-DBMS (Oracle) - IBM India Pvt Ltd
+Skill Details 
+CLIENTS- Exprience - 30 months
+MACHINE LEARNING- Exprience - 30 months
+ORACLE- Exprience - 30 months
+SQL- Exprience - 30 months
+EXCELLENT COMMUNICATION SKILLS- Exprience - 6 monthsCompany Details 
+company - IBM India Pvt Ltd
+description - Client: Blue Cross Blue Shield MA: Massachusetts Health Insurance
+â¢   Used Oracle SQL to store and organize data. This includes capacity planning, installation, configuration, database
+design, migration, security, troubleshooting, backup and data recovery.
+â¢   Worked with client databases installed on Oracle v10, v11, v12 on a Linux platform.
+
+â¢   Proficient communication with clients across locations facilitating data elicitation.
+
+â¢   Handling numerous business requests and solving them diligently within the given time frame and responding quickly and effectively to production issues within SLA.
+
+â¢   Leading a team in co ordination with business to conduct weekly checkouts of the database servers and systems
+
+IBM Certifications
+Statistics 101, Applied Data Science with R, Big Data Foundations, Data Science Foundations
+
+Business Analytics Certification (Pune)
+Worked on Retail and Banking projects, to design a predictive business model using machine learning techniques in
+R programming for an efficient business and marketing strategy."

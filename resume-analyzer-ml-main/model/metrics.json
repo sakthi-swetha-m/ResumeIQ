@@ -1,0 +1,61 @@
+{
+  "algorithm": "TF-IDF (unigrams + bigrams, sublinear TF) + Logistic Regression (L-BFGS, C=5.0)",
+  "dataset_samples": 54,
+  "num_categories": 5,
+  "train_samples": 43,
+  "test_samples": 11,
+  "holdout_accuracy": 0.9091,
+  "weighted_precision": 0.9318,
+  "weighted_recall": 0.9091,
+  "weighted_f1": 0.9004,
+  "macro_precision": 0.95,
+  "macro_recall": 0.9,
+  "macro_f1": 0.9048,
+  "cv_mean_accuracy": 0.9636,
+  "cv_std_accuracy": 0.0727,
+  "classes": [
+    "Advocate",
+    "Data Science",
+    "Database",
+    "HR",
+    "Java Developer"
+  ],
+  "confusion_matrix": [
+    [
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      3
+    ]
+  ],
+  "note": "If trained on generate_dataset.py's synthetic data, expect higher scores than on noisy real-world resumes. For production generalization, train on anonymized real resumes (e.g., 200+ varied resumes per category)."
+}
